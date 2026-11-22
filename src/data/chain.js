@@ -2168,6 +2168,11 @@ const chainArray = [
         url: 'https://gnosis.blockscout.com',
         icon: 'blockscout',
         standard: 'EIP3091'
+      },
+      {
+        name: 'Codex Scan',
+        url: 'https://scan.codex.io/xdai',
+        standard: 'EIP3091'
       }
     ]
   },
@@ -2762,6 +2767,11 @@ const chainArray = [
         name: 'Unichain Mainnet Explorer',
         url: 'https://unichain.blockscout.com',
         standard: 'EIP3091'
+      },
+      {
+        name: 'Codex Scan',
+        url: 'https://scan.codex.io/unichain',
+        standard: 'EIP3091'
       }
     ]
   },
@@ -3057,6 +3067,11 @@ const chainArray = [
         name: 'Monadscan',
         url: 'https://monadscan.com',
         standard: 'EIP3091'
+      },
+      {
+        name: 'Codex Scan',
+        url: 'https://scan.codex.io/mon',
+        standard: 'EIP3091'
       }
     ]
   },
@@ -3139,6 +3154,11 @@ const chainArray = [
         url: 'https://explorer.soniclabs.com',
         icon: 'sonic',
         standard: 'none'
+      },
+      {
+        name: 'Codex Scan',
+        url: 'https://scan.codex.io/sonic',
+        standard: 'EIP3091'
       }
     ]
   },
@@ -4064,7 +4084,11 @@ const chainArray = [
   {
     name: 'X Layer Mainnet',
     chain: 'X Layer',
-    rpc: [ 'https://rpc.xlayer.tech', 'https://xlayerrpc.okx.com' ],
+    rpc: [
+      'https://rpc.xlayer.tech',
+      'https://xlayerrpc.okx.com',
+      'https://api.blockvectra.com/v1/xlayer_mainnet/public'
+    ],
     faucets: [],
     nativeCurrency: {
       name: 'X Layer Global Utility Token',
@@ -6138,6 +6162,11 @@ const chainArray = [
         url: 'https://explorer.zksync.io',
         icon: 'zksync-era',
         standard: 'EIP3091'
+      },
+      {
+        name: 'Codex Scan',
+        url: 'https://scan.codex.io/zksync',
+        standard: 'EIP3091'
       }
     ],
     parent: {
@@ -6897,6 +6926,20 @@ const chainArray = [
     }
   },
   {
+    name: 'Maroo',
+    chain: 'MAROO',
+    icon: 'maroo',
+    rpc: [],
+    faucets: [],
+    nativeCurrency: { name: 'OKRW', symbol: 'OKRW', decimals: 18 },
+    infoURL: 'https://maroo.io',
+    shortName: 'maroo',
+    chainId: 410,
+    networkId: 410,
+    status: 'incubating',
+    explorers: []
+  },
+  {
     name: 'Pepe Chain Mainnet',
     chain: 'PC',
     status: 'active',
@@ -7412,6 +7455,11 @@ const chainArray = [
         name: 'blockscout',
         url: 'https://worldchain-mainnet.explorer.alchemy.com',
         icon: 'blockscout',
+        standard: 'EIP3091'
+      },
+      {
+        name: 'Codex Scan',
+        url: 'https://scan.codex.io/worldchain',
         standard: 'EIP3091'
       }
     ]
@@ -13471,7 +13519,7 @@ const chainArray = [
       'https://evm-rpc-testnet.sei-apis.com',
       'wss://evm-ws-testnet.sei-apis.com'
     ],
-    faucets: [ 'https://atlantic-2.app.sei.io/faucet' ],
+    faucets: [],
     nativeCurrency: { name: 'Sei', symbol: 'SEI', decimals: 18 },
     infoURL: 'https://www.sei.io',
     shortName: 'sei-testnet',
@@ -16264,21 +16312,25 @@ const chainArray = [
     ]
   },
   {
-    name: 'INNBC Chain Mainnet',
+    name: 'INNBC Chain',
     chain: 'INNBC',
+    icon: 'innbc',
     rpc: [ 'https://innbcchain.io/rpc' ],
     faucets: [],
-    nativeCurrency: {
-      name: 'InnovativeBioresearchCoin',
-      symbol: 'INNBC',
-      decimals: 18
-    },
+    nativeCurrency: { name: 'INNBC Chain', symbol: 'INNBC', decimals: 18 },
     features: [ { name: 'EIP155' }, { name: 'EIP1559' } ],
-    infoURL: 'https://innbcchain.io',
+    infoURL: 'https://www.innbcchain.io',
     shortName: 'innbc',
     chainId: 1982,
     networkId: 1982,
-    status: 'active'
+    status: 'active',
+    explorers: [
+      {
+        name: 'INNBCScan',
+        url: 'https://www.innbcscan.io',
+        standard: 'EIP3091'
+      }
+    ]
   },
   {
     name: 'Krown Mainnet',
@@ -20900,6 +20952,26 @@ const chainArray = [
     ]
   },
   {
+    name: 'ZETAPHY',
+    chain: 'ZETAPHY',
+    icon: 'zetaphy',
+    rpc: [ 'https://129-221-199-191.sslip.io' ],
+    faucets: [ 'https://app.sawasdeecoin.com/?tab=earn' ],
+    nativeCurrency: { name: 'ZETAPHY', symbol: 'ZTPHY', decimals: 18 },
+    features: [ { name: 'EIP155' }, { name: 'EIP1559' } ],
+    infoURL: 'https://app.sawasdeecoin.com',
+    shortName: 'zetaphy',
+    chainId: 3659,
+    networkId: 3659,
+    explorers: [
+      {
+        name: 'ZETAPHY Explorer',
+        url: 'https://explorer.sawasdeecoin.com/?network=mainnet',
+        standard: 'none'
+      }
+    ]
+  },
+  {
     name: 'Jouleverse',
     chain: 'J',
     rpc: [ 'https://rpc.jnsdao.com' ],
@@ -23082,6 +23154,11 @@ const chainArray = [
       {
         name: 'Mantle Explorer',
         url: 'https://explorer.mantle.xyz',
+        standard: 'EIP3091'
+      },
+      {
+        name: 'Codex Scan',
+        url: 'https://scan.codex.io/mantle',
         standard: 'EIP3091'
       }
     ],
@@ -31727,6 +31804,26 @@ const chainArray = [
     }
   },
   {
+    name: 'Riverbit Mainnet',
+    chain: 'RBT',
+    icon: 'riverbit',
+    rpc: [ 'https://app.riverbit.io/api/rpc?chainId=12588' ],
+    faucets: [],
+    nativeCurrency: { name: 'Riverbit token', symbol: 'RBT', decimals: 18 },
+    infoURL: 'https://app.riverbit.io',
+    shortName: 'riverbit',
+    chainId: 12588,
+    networkId: 12588,
+    explorers: [
+      {
+        name: 'Riverbit Explorer',
+        url: 'https://app.riverbit.io/explorer',
+        icon: 'riverbit',
+        standard: 'none'
+      }
+    ]
+  },
+  {
     name: 'Riverbit Testnet',
     chain: 'RBT',
     rpc: [ 'https://pre.riverbit.io/api/rpc?chainId=12589' ],
@@ -37030,6 +37127,20 @@ const chainArray = [
     networkId: 40204
   },
   {
+    name: 'Maroo Preview',
+    chain: 'MAROO',
+    icon: 'maroo',
+    rpc: [],
+    faucets: [],
+    nativeCurrency: { name: 'OKRW', symbol: 'OKRW', decimals: 18 },
+    infoURL: 'https://maroo.io',
+    shortName: 'maroo-preview',
+    chainId: 41001,
+    networkId: 41001,
+    status: 'incubating',
+    explorers: []
+  },
+  {
     name: 'Aleph Zero EVM',
     chain: 'Aleph Zero EVM',
     icon: 'aleph-zero',
@@ -37707,7 +37818,8 @@ const chainArray = [
       'wss://avalanche-c-chain-rpc.publicnode.com',
       'https://xrpc.cl/avalanche',
       'https://avalanche-rpc.blockreq.com/v1/rpc/public',
-      'https://rpc.swiftnodes.io/rpc/avalanche?key=${SWIFTNODES_API_KEY}'
+      'https://rpc.swiftnodes.io/rpc/avalanche?key=${SWIFTNODES_API_KEY}',
+      'https://api.blockvectra.com/v1/avax_mainnet/public'
     ],
     features: [ { name: 'EIP1559' } ],
     faucets: [],
@@ -39725,6 +39837,11 @@ const chainArray = [
         name: 'Ink Explorer',
         url: 'https://explorer.inkonchain.com',
         standard: 'EIP3091'
+      },
+      {
+        name: 'Codex Scan',
+        url: 'https://scan.codex.io/ink',
+        standard: 'EIP3091'
       }
     ],
     status: 'active'
@@ -39896,7 +40013,8 @@ const chainArray = [
       'wss://linea-mainnet.infura.io/ws/v3/${INFURA_API_KEY}',
       'https://linea-rpc.publicnode.com',
       'wss://linea-rpc.publicnode.com',
-      'https://linea-rpc.blockreq.com/v1/rpc/public'
+      'https://linea-rpc.blockreq.com/v1/rpc/public',
+      'https://api.blockvectra.com/v1/linea_mainnet/public'
     ],
     faucets: [],
     nativeCurrency: { name: 'Linea Ether', symbol: 'ETH', decimals: 18 },
@@ -39934,7 +40052,7 @@ const chainArray = [
       'https://metis-sepolia-rpc.publicnode.com',
       'wss://metis-sepolia-rpc.publicnode.com'
     ],
-    faucets: [ 'https://sepolia.faucet.metisdevops.link' ],
+    faucets: [],
     nativeCurrency: { name: 'tMetis', symbol: 'tMETIS', decimals: 18 },
     infoURL: 'https://www.metis.io',
     shortName: 'metis-sepolia',
@@ -42236,6 +42354,11 @@ const chainArray = [
       {
         name: 'Berascan Berachain Block Explorer',
         url: 'https://berascan.com',
+        standard: 'EIP3091'
+      },
+      {
+        name: 'Codex Scan',
+        url: 'https://scan.codex.io/bera',
         standard: 'EIP3091'
       }
     ]
@@ -48012,7 +48135,7 @@ const chainArray = [
       'https://erpc.rope.network',
       'wss://ws.rope.network'
     ],
-    faucets: [ 'https://faucet.datachain.network' ],
+    faucets: [],
     nativeCurrency: { name: 'DC FAT', symbol: 'FAT', decimals: 18 },
     infoURL: 'https://datachain.network',
     shortName: 'datachain',
@@ -49706,6 +49829,11 @@ const chainArray = [
       {
         name: 'Scrollscan',
         url: 'https://scrollscan.com',
+        standard: 'EIP3091'
+      },
+      {
+        name: 'Codex Scan',
+        url: 'https://scan.codex.io/scroll',
         standard: 'EIP3091'
       }
     ],
@@ -58611,6 +58739,33 @@ const chainArray = [
       type: 'L2',
       chain: 'eip155-421614',
       bridges: [ { url: 'https://bridge.arbitrum.io' } ]
+    }
+  },
+  {
+    name: 'Latheon Testnet',
+    title: 'Latheon Test Chain (Arbitrum Orbit on Arbitrum Sepolia)',
+    chain: 'LTH',
+    rpc: [ 'https://rpc.testnet.latheon.xyz' ],
+    faucets: [ 'https://explorer.testnet.latheon.xyz/faucet' ],
+    nativeCurrency: { name: 'Latheon Test Token', symbol: 'LTH', decimals: 18 },
+    features: [ { name: 'EIP155' }, { name: 'EIP1559' } ],
+    infoURL: 'https://latheon.xyz',
+    shortName: 'lth-test',
+    chainId: 60531373273,
+    networkId: 60531373273,
+    slip44: 1,
+    status: 'active',
+    explorers: [
+      {
+        name: 'Latheon Testnet Explorer',
+        url: 'https://explorer.testnet.latheon.xyz',
+        standard: 'EIP3091'
+      }
+    ],
+    parent: {
+      type: 'L2',
+      chain: 'eip155-421614',
+      bridges: [ { url: 'https://latheon.xyz/bridge' } ]
     }
   },
   {
