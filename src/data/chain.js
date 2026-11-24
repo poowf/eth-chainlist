@@ -26,6 +26,7 @@ const chainArray = [
       'https://ethereum-rpc.blockreq.com/v1/rpc/public',
       'https://rpc.swiftnodes.io/rpc/eth?key=${SWIFTNODES_API_KEY}',
       'https://api.blockvectra.com/v1/eth_mainnet/public',
+      'https://eth.backrun.io',
       'https://ethereum-mainnet.rpc.thyme.sh/public'
     ],
     features: [ { name: 'EIP155' }, { name: 'EIP1559' } ],
@@ -1220,7 +1221,8 @@ const chainArray = [
       'https://xrpc.cl/bsc',
       'https://bsc-rpc.blockreq.com/v1/rpc/public',
       'https://rpc.swiftnodes.io/rpc/bsc?key=${SWIFTNODES_API_KEY}',
-      'https://api.blockvectra.com/v1/bsc_mainnet/public'
+      'https://api.blockvectra.com/v1/bsc_mainnet/public',
+      'https://bsc.backrun.io'
     ],
     faucets: [],
     nativeCurrency: { name: 'BNB Chain Native Token', symbol: 'BNB', decimals: 18 },
@@ -2748,7 +2750,8 @@ const chainArray = [
       'https://unichain-rpc.publicnode.com',
       'wss://unichain-rpc.publicnode.com',
       'https://unichain-rpc.blockreq.com/v1/rpc/public',
-      'https://rpc.swiftnodes.io/rpc/unichain?key=${SWIFTNODES_API_KEY}'
+      'https://rpc.swiftnodes.io/rpc/unichain?key=${SWIFTNODES_API_KEY}',
+      'https://rpc.nodeflare.app/unichain/public'
     ],
     faucets: [],
     nativeCurrency: { name: 'Ether', symbol: 'ETH', decimals: 18 },
@@ -7276,6 +7279,69 @@ const chainArray = [
     }
   },
   {
+    name: 'TSX Testnet',
+    chain: 'TSX',
+    icon: 'tsx',
+    rpc: [ 'https://testnet.tsx.network/rpc' ],
+    features: [ { name: 'EIP155' }, { name: 'EIP1559' } ],
+    faucets: [ 'https://tsx.network/faucet' ],
+    nativeCurrency: { name: 'TSX', symbol: 'TSX', decimals: 18 },
+    infoURL: 'https://tsx.network',
+    shortName: 'tsx-testnet',
+    chainId: 445,
+    networkId: 445,
+    explorers: [
+      {
+        name: 'TSX Explorer',
+        url: 'https://scan.tsx.network/testnet',
+        icon: 'tsx',
+        standard: 'EIP3091'
+      }
+    ]
+  },
+  {
+    name: 'TSX Bastion',
+    chain: 'TSX',
+    icon: 'tsx',
+    rpc: [ 'https://bastion.tsx.network/rpc' ],
+    features: [ { name: 'EIP155' }, { name: 'EIP1559' } ],
+    faucets: [],
+    nativeCurrency: { name: 'TSX', symbol: 'TSX', decimals: 18 },
+    infoURL: 'https://tsx.network',
+    shortName: 'tsx-bastion',
+    chainId: 454,
+    networkId: 454,
+    explorers: [
+      {
+        name: 'TSX Explorer',
+        url: 'https://scan.tsx.network/bastion',
+        icon: 'tsx',
+        standard: 'EIP3091'
+      }
+    ]
+  },
+  {
+    name: 'TSX Horizon',
+    chain: 'TSX',
+    icon: 'tsx',
+    rpc: [ 'https://horizon.tsx.network/rpc' ],
+    features: [ { name: 'EIP155' }, { name: 'EIP1559' } ],
+    faucets: [],
+    nativeCurrency: { name: 'TSX', symbol: 'TSX', decimals: 18 },
+    infoURL: 'https://tsx.network',
+    shortName: 'tsx-horizon',
+    chainId: 455,
+    networkId: 455,
+    explorers: [
+      {
+        name: 'TSX Explorer',
+        url: 'https://scan.tsx.network/horizon',
+        icon: 'tsx',
+        standard: 'EIP3091'
+      }
+    ]
+  },
+  {
     name: 'ARZIO Chain',
     chain: 'ARZIO',
     icon: 'arzio',
@@ -9444,17 +9510,14 @@ const chainArray = [
     name: 'MAAL Chain',
     chain: 'MAAL',
     icon: 'maal',
-    rpc: [
-      'https://node1-mainnet.maalscan.io/',
-      'https://node2-mainnet.maalscan.io/',
-      'https://node3-mainnet.maalscan.io/'
-    ],
+    rpc: [],
     faucets: [],
     nativeCurrency: { name: 'MAAL', symbol: 'MAAL', decimals: 18 },
     infoURL: 'https://www.maalchain.com/',
     shortName: 'maal',
     chainId: 786,
     networkId: 786,
+    status: 'deprecated',
     explorers: [
       {
         name: 'maalscan',
@@ -35483,6 +35546,33 @@ const chainArray = [
     }
   },
   {
+    name: 'ArmChain Mainnet',
+    chain: 'ARM',
+    rpc: [],
+    faucets: [],
+    nativeCurrency: { name: 'ARM', symbol: 'ARM', decimals: 18 },
+    features: [ { name: 'EIP155' }, { name: 'EIP1559' } ],
+    infoURL: 'https://armchain.org',
+    shortName: 'arm',
+    chainId: 27600,
+    networkId: 27600,
+    status: 'incubating'
+  },
+  {
+    name: 'ArmChain Testnet',
+    chain: 'ARM',
+    rpc: [],
+    faucets: [],
+    nativeCurrency: { name: 'Testnet ARM', symbol: 'ARM', decimals: 18 },
+    features: [ { name: 'EIP155' }, { name: 'EIP1559' } ],
+    infoURL: 'https://armchain.org',
+    shortName: 'tarm',
+    chainId: 27601,
+    networkId: 27601,
+    slip44: 1,
+    status: 'incubating'
+  },
+  {
     name: 'zeroone Mainnet Subnet',
     chain: 'ZEROONEMAI',
     rpc: [ 'https://subnets.avax.network/zeroonemai/mainnet/rpc' ],
@@ -37543,7 +37633,7 @@ const chainArray = [
   {
     name: 'Tempo Testnet Andantino (Deprecated)',
     chain: 'ETH',
-    rpc: [ 'https://rpc.testnet.tempo.xyz' ],
+    rpc: [],
     faucets: [],
     nativeCurrency: { name: 'No native currency', symbol: 'USD', decimals: 18 },
     infoURL: 'https://tempo.xyz',
@@ -37552,14 +37642,7 @@ const chainArray = [
     networkId: 42429,
     icon: 'tempo',
     status: 'deprecated',
-    explorers: [
-      {
-        name: 'tempo-explorer',
-        url: 'https://explore.andantino.tempo.xyz',
-        icon: 'tempo',
-        standard: 'EIP3091'
-      }
-    ]
+    explorers: []
   },
   {
     name: 'Tempo Testnet Moderato',
@@ -39147,6 +39230,43 @@ const chainArray = [
       }
     ],
     parent: { type: 'L2', chain: 'eip155-52225' }
+  },
+  {
+    name: 'Quinvium',
+    chain: 'QU',
+    rpc: [ 'https://rpc.quinvium.com' ],
+    faucets: [],
+    nativeCurrency: { name: 'Quinvium', symbol: 'QU', decimals: 18 },
+    infoURL: 'https://quinvium.com',
+    shortName: 'qu',
+    chainId: 52401,
+    networkId: 52401,
+    explorers: [
+      {
+        name: 'Quinvium Explorer',
+        url: 'https://explorer.quinvium.com',
+        standard: 'EIP3091'
+      }
+    ]
+  },
+  {
+    name: 'Quinvium Testnet',
+    chain: 'QU',
+    rpc: [ 'https://rpc1.quinvium.com' ],
+    faucets: [],
+    nativeCurrency: { name: 'Quinvium Testnet', symbol: 'tQU', decimals: 18 },
+    infoURL: 'https://quinvium.com',
+    shortName: 'qu-test',
+    chainId: 52402,
+    networkId: 52402,
+    slip44: 1,
+    explorers: [
+      {
+        name: 'Quinvium Testnet Explorer',
+        url: 'https://testnet.quinvium.com',
+        standard: 'EIP3091'
+      }
+    ]
   },
   {
     name: 'Regulated Layer One',
@@ -42650,6 +42770,36 @@ const chainArray = [
     parent: { type: 'L2', chain: 'eip155-1' }
   },
   {
+    name: 'SteemVM',
+    title: 'SteemVM Mainnet (SteemVM-Manaslu-81630)',
+    chain: 'SteemVM',
+    icon: 'steemvm',
+    rpc: [ 'https://evm.steemvmscan.com', 'wss://evm-ws.steemvmscan.com' ],
+    features: [ { name: 'EIP155' }, { name: 'EIP1559' } ],
+    faucets: [],
+    nativeCurrency: { name: 'Steem', symbol: 'STEEM', decimals: 18 },
+    infoURL: 'https://svmapp.com',
+    shortName: 'steemvm',
+    chainId: 81630,
+    networkId: 81630,
+    slip44: 60,
+    status: 'active',
+    explorers: [
+      {
+        name: 'SteemVM Blockscout',
+        url: 'https://evmscan.steemvmscan.com',
+        icon: 'blockscout',
+        standard: 'EIP3091'
+      },
+      {
+        name: 'SVM Scan',
+        url: 'https://steemvmscan.com',
+        icon: 'steemvm',
+        standard: 'none'
+      }
+    ]
+  },
+  {
     name: 'Quantum Chain Mainnet',
     chain: 'QNET',
     icon: 'qnet',
@@ -44743,7 +44893,7 @@ const chainArray = [
   {
     name: 'VeChain Testnet',
     chain: 'VeChain',
-    rpc: [ 'https://rpc-testnet.vechain.energy' ],
+    rpc: [],
     faucets: [ 'https://faucet.vecha.in' ],
     nativeCurrency: { name: 'VeChain', symbol: 'VET', decimals: 18 },
     infoURL: 'https://vechain.org',
@@ -44751,13 +44901,7 @@ const chainArray = [
     chainId: 100010,
     networkId: 100010,
     slip44: 1,
-    explorers: [
-      {
-        name: 'VeChain Explorer',
-        url: 'https://explore-testnet.vechain.org',
-        standard: 'none'
-      }
-    ]
+    explorers: []
   },
   {
     name: 'QuarkChain L2 Mainnet',
@@ -52454,6 +52598,25 @@ const chainArray = [
     ]
   },
   {
+    name: 'Primium Testnet',
+    chain: 'PRIMIUM',
+    rpc: [ 'https://node1-testnet.codexnetwork.org' ],
+    faucets: [],
+    nativeCurrency: { name: 'DEX', symbol: 'DEX', decimals: 18 },
+    infoURL: 'https://staking-testnet.codexnetwork.org/',
+    shortName: 'primium-testnet',
+    chainId: 1234571,
+    networkId: 1234571,
+    slip44: 1,
+    explorers: [
+      {
+        name: 'Primium Explorer',
+        url: 'https://explorer-testnet.codexnetwork.org',
+        standard: 'EIP3091'
+      }
+    ]
+  },
+  {
     name: 'zKatana',
     shortName: 'azktn',
     title: 'Astar zkEVM Testnet zKatana',
@@ -53207,6 +53370,25 @@ const chainArray = [
       {
         name: 'manta-testnet Explorer',
         url: 'https://pacific-explorer.sepolia-testnet.manta.network',
+        standard: 'EIP3091'
+      }
+    ]
+  },
+  {
+    name: 'Pagachain',
+    chain: 'Pagachain',
+    rpc: [ 'https://pagachain.com' ],
+    faucets: [],
+    nativeCurrency: { name: 'Cent', symbol: 'CENT', decimals: 18 },
+    features: [ { name: 'EIP155' }, { name: 'EIP1559' } ],
+    infoURL: 'https://explorer.pagachain.com',
+    shortName: 'pagachain',
+    chainId: 3690369,
+    networkId: 3690369,
+    explorers: [
+      {
+        name: 'Pagachain Explorer',
+        url: 'https://explorer.pagachain.com',
         standard: 'EIP3091'
       }
     ]
