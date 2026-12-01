@@ -1215,7 +1215,6 @@ const chainArray = [
       'https://bsc-dataseed4.ninicoin.io',
       'https://bsc-rpc.publicnode.com',
       'https://bsc-rpc-public.chainpulse.cc',
-      'https://rpc.backrunshield.com',
       'wss://bsc-rpc.publicnode.com',
       'wss://bsc-ws-node.nariox.org',
       'https://xrpc.cl/bsc',
@@ -2211,10 +2210,7 @@ const chainArray = [
     name: 'WorldLand Mainnet',
     chain: 'Worldland',
     icon: 'worldland',
-    rpc: [
-      'https://seoul.worldland.foundation',
-      'https://seoul2.worldland.foundation'
-    ],
+    rpc: [ 'https://seoul.worldland.foundation' ],
     faucets: [],
     nativeCurrency: { name: 'Worldland', symbol: 'WLC', decimals: 18 },
     infoURL: 'https://worldland.foundation',
@@ -2358,16 +2354,24 @@ const chainArray = [
     ]
   },
   {
-    name: 'Proton Testnet',
-    chain: 'XPR',
-    rpc: [ 'https://protontestnet.greymass.com/' ],
+    name: 'SwissLedger',
+    chain: 'SWISS',
+    rpc: [ 'https://swiss-ledger-rpc.noku.io' ],
     faucets: [],
-    nativeCurrency: { name: 'Proton', symbol: 'XPR', decimals: 4 },
-    infoURL: 'https://protonchain.com',
-    shortName: 'xpr',
+    nativeCurrency: { name: 'SWISS', symbol: 'SWISS', decimals: 18 },
+    features: [ { name: 'EIP155' } ],
+    infoURL: 'https://ledger.swiss',
+    shortName: 'swissledger',
     chainId: 110,
     networkId: 110,
-    slip44: 1
+    redFlags: [ 'reusedChainId' ],
+    explorers: [
+      {
+        name: 'Explorer',
+        url: 'https://explorer.ledger.swiss',
+        standard: 'EIP3091'
+      }
+    ]
   },
   {
     name: 'EtherLite Chain',
@@ -19411,10 +19415,7 @@ const chainArray = [
     name: 'Orbinum Testnet',
     chain: 'ORB',
     icon: 'orbinum',
-    rpc: [
-      'https://rpc-1.testnet.orbinum.io',
-      'https://rpc-2.testnet.orbinum.io'
-    ],
+    rpc: [ 'https://rpc.testnet.orbinum.io' ],
     faucets: [ 'https://faucet.orbinum.network' ],
     nativeCurrency: { name: 'ORB', symbol: 'ORB', decimals: 18 },
     infoURL: 'https://orbinum.network',
@@ -20396,6 +20397,26 @@ const chainArray = [
     ]
   },
   {
+    name: 'QuantumAI Blockchain',
+    chain: 'QBC',
+    rpc: [ 'https://qvm.qbc.network/jsonrpc' ],
+    faucets: [],
+    nativeCurrency: { name: 'QBC', symbol: 'QBC', decimals: 18 },
+    features: [ { name: 'EIP155' } ],
+    infoURL: 'https://qbc.network',
+    shortName: 'qbc',
+    chainId: 3303,
+    networkId: 3303,
+    status: 'active',
+    explorers: [
+      {
+        name: 'QBC Explorer',
+        url: 'https://qbc.network/explorer',
+        standard: 'none'
+      }
+    ]
+  },
+  {
     name: 'Debounce Subnet Testnet',
     chain: 'Debounce Network',
     icon: 'debounce',
@@ -20620,11 +20641,7 @@ const chainArray = [
     name: 'Meroneum',
     chain: 'MERON',
     icon: 'meron',
-    rpc: [
-      'https://mainnet-node1.meronscan.ai/',
-      'https://mainnet-node2.meronscan.ai/',
-      'https://mainnet-node3.meronscan.ai/'
-    ],
+    rpc: [ 'https://mainnet-node1.meronscan.ai/' ],
     faucets: [],
     nativeCurrency: { name: 'MERON', symbol: 'MERON', decimals: 18 },
     infoURL: 'https://www.meroneum.ai',
@@ -20770,7 +20787,7 @@ const chainArray = [
     name: 'LayerEdge testnet',
     chain: 'LayerEdge',
     rpc: [ 'https://testnet-rpc.layeredge.io' ],
-    faucets: [ 'https://testnet-faucet.layeredge.io' ],
+    faucets: [],
     nativeCurrency: { name: 'Bitcoin', symbol: 'BTC', decimals: 18 },
     infoURL: 'https://www.layeredge.io',
     shortName: 'LayerEdge-testnet',
@@ -22076,7 +22093,7 @@ const chainArray = [
     name: 'SX Rollup',
     chain: 'SX',
     icon: 'SX',
-    rpc: [ 'https://rpc.sx-rollup.gelato.digital' ],
+    rpc: [ 'https://rpc-rollup.sx.technology' ],
     faucets: [],
     nativeCurrency: { name: 'SX Network', symbol: 'SX', decimals: 18 },
     infoURL: 'https://www.sx.technology',
@@ -23394,7 +23411,9 @@ const chainArray = [
       'wss://rpc.beamrpc.com',
       'https://arc.drpc.org',
       'wss://arc.drpc.org',
-      'https://arc-rpc.blockreq.com/v1/rpc/public'
+      'https://arc-rpc.blockreq.com/v1/rpc/public',
+      'https://arc.nodely.dev',
+      'wss://arc.nodely.dev/ws'
     ],
     faucets: [ 'https://apexfaucet.xyz/arc/faucet/' ],
     nativeCurrency: { name: 'USDC', symbol: 'USDC', decimals: 18 },
@@ -26486,6 +26505,22 @@ const chainArray = [
         standard: 'EIP3091'
       }
     ]
+  },
+  {
+    name: 'SkyX Network',
+    chain: 'SKYX',
+    rpc: [
+      'https://evm-rpc.skytradepro.com',
+      'wss://evm-rpc.skytradepro.com/ws'
+    ],
+    faucets: [],
+    nativeCurrency: { name: 'SKYX', symbol: 'SKYX', decimals: 18 },
+    features: [ { name: 'EIP155' }, { name: 'EIP1559' } ],
+    infoURL: 'https://pro.skytradepro.com',
+    shortName: 'skyx',
+    chainId: 7599,
+    networkId: 7599,
+    icon: 'skyx'
   },
   {
     name: 'CarrChain Mainnet',
@@ -45052,12 +45087,12 @@ const chainArray = [
     redFlags: [ 'reusedChainId' ]
   },
   {
-    name: 'Xitcoin',
+    name: 'Xitchain',
     chain: 'XITCOIN',
     faucets: [],
     rpc: [],
     nativeCurrency: { name: 'Xitcoin', symbol: 'XTC', decimals: 18 },
-    infoURL: 'https://xitcoin.gitbook.io/guide/',
+    infoURL: 'https://xitcoin.com/chain/',
     shortName: 'Xitcoin',
     chainId: 101088,
     networkId: 101088,
@@ -45066,20 +45101,20 @@ const chainArray = [
     status: 'incubating'
   },
   {
-    name: 'Xitcoin Testnet',
+    name: 'Xitchain Testnet',
     chain: 'XITCOIN',
-    faucets: [ 'https://faucet-testnet.xitcoin.org/' ],
-    rpc: [ 'https://evm-rpc-testnet.xitcoin.org' ],
+    faucets: [ 'https://faucet-testnet.xitchain.com/' ],
+    rpc: [ 'https://evm-rpc-testnet.xitchain.com' ],
     nativeCurrency: { name: 'Xitcoin', symbol: 'XTC', decimals: 18 },
-    infoURL: 'https://xitcoin.gitbook.io/guide/',
+    infoURL: 'https://xitcoin.com/chain/',
     shortName: 'xtct',
     chainId: 101089,
     networkId: 101089,
     icon: 'xitcoin',
     explorers: [
       {
-        name: 'Xitcoin Testnet Explorer',
-        url: 'https://evm-explorer-testnet.xitcoin.org',
+        name: 'Xitchain Testnet Explorer',
+        url: 'https://evm-explorer-testnet.xitchain.com',
         standard: 'EIP3091'
       }
     ]
@@ -45852,6 +45887,29 @@ const chainArray = [
         standard: 'EIP3091'
       }
     ]
+  },
+  {
+    name: 'ACE Chain Testnet',
+    chain: 'ACE',
+    rpc: [ 'https://testnet.acechain.io/rpc' ],
+    faucets: [],
+    nativeCurrency: { name: 'ACE', symbol: 'ACE', decimals: 9 },
+    infoURL: 'https://acechain.io',
+    shortName: 'acechain-testnet',
+    chainId: 122766,
+    networkId: 122766
+  },
+  {
+    name: 'ACE Chain',
+    chain: 'ACE',
+    rpc: [ 'https://rpc.acechain.io' ],
+    faucets: [],
+    nativeCurrency: { name: 'ACE', symbol: 'ACE', decimals: 9 },
+    infoURL: 'https://acechain.io',
+    shortName: 'acechain',
+    chainId: 122776,
+    networkId: 122776,
+    status: 'incubating'
   },
   {
     name: 'Gemchain',
@@ -59348,12 +59406,12 @@ const chainArray = [
     ]
   },
   {
-    name: 'STRATO Mainnet',
+    name: 'STRATO',
     chain: 'STRATO',
     icon: 'strato',
     rpc: [ 'https://app.strato.nexus/rpc' ],
     faucets: [],
-    nativeCurrency: { name: 'USDST', symbol: 'USDST', decimals: 18 },
+    nativeCurrency: { name: 'STRATO', symbol: 'STRATO', decimals: 18 },
     infoURL: 'https://strato.nexus',
     shortName: 'strato',
     chainId: 123354377739506,
@@ -59373,7 +59431,7 @@ const chainArray = [
     icon: 'strato',
     rpc: [ 'https://app.testnet.strato.nexus/rpc' ],
     faucets: [],
-    nativeCurrency: { name: 'USDST', symbol: 'USDST', decimals: 18 },
+    nativeCurrency: { name: 'STRATO', symbol: 'STRATO', decimals: 18 },
     infoURL: 'https://strato.nexus',
     shortName: 'strato-testnet',
     chainId: 195049586845898,
