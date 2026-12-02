@@ -5738,6 +5738,19 @@ const chainArray = [
     explorers: []
   },
   {
+    name: 'Yoa Mainnet',
+    chain: 'YOA',
+    rpc: [],
+    features: [ { name: 'EIP155' }, { name: 'EIP1559' } ],
+    faucets: [],
+    nativeCurrency: { name: 'Yoa', symbol: 'YOA', decimals: 18 },
+    infoURL: 'https://yoa.network',
+    shortName: 'yoa',
+    chainId: 299,
+    networkId: 299,
+    status: 'incubating'
+  },
+  {
     name: 'zkSync Sepolia Testnet',
     chain: 'ETH',
     rpc: [
@@ -6211,10 +6224,10 @@ const chainArray = [
   {
     name: 'VirBiCoin',
     chain: 'VBC',
-    rpc: [ 'https://rpc.digitalregion.jp' ],
+    rpc: [ 'https://rpc.virbicoin.com' ],
     faucets: [],
     nativeCurrency: { name: 'VBC', symbol: 'VBC', decimals: 18 },
-    infoURL: 'https://vbc.digitalregion.jp',
+    infoURL: 'https://www.virbicoin.com',
     shortName: 'virbicoin',
     chainId: 329,
     networkId: 329,
@@ -6222,7 +6235,7 @@ const chainArray = [
     explorers: [
       {
         name: 'VirBiCoin Explorer',
-        url: 'https://explorer.digitalregion.jp',
+        url: 'https://explorer.virbicoin.com',
         icon: 'vbc',
         standard: 'EIP3091'
       }
@@ -6598,6 +6611,11 @@ const chainArray = [
       {
         name: 'otterscan',
         url: 'https://otter.pulsechain.com',
+        standard: 'EIP3091'
+      },
+      {
+        name: '369scanner',
+        url: 'https://369scanner.com',
         standard: 'EIP3091'
       }
     ]
@@ -7441,6 +7459,19 @@ const chainArray = [
     }
   },
   {
+    name: 'Synergy Mainnet-beta',
+    chain: 'SNRG',
+    rpc: [],
+    faucets: [],
+    nativeCurrency: { name: 'Synergy Coin', symbol: 'SNRG', decimals: 9 },
+    infoURL: 'https://synergy-network.io',
+    shortName: 'snrg',
+    chainId: 469,
+    networkId: 469,
+    icon: 'synergy-network',
+    status: 'incubating'
+  },
+  {
     name: 'zkXPLA Testnet',
     chain: 'zkXPLA',
     rpc: [ 'https://testnet-rpc.zkxpla.io' ],
@@ -7681,10 +7712,10 @@ const chainArray = [
   {
     name: 'DotOne Smart Chain',
     chain: 'DOTO',
-    rpc: [ 'https://rpc.dotone.network' ],
+    rpc: [ 'https://rpc.dotone.online' ],
     faucets: [],
     nativeCurrency: { name: 'Doto', symbol: 'DOTO', decimals: 18 },
-    infoURL: 'https://dotone.network',
+    infoURL: 'https://dotone.online',
     shortName: 'doto',
     chainId: 505,
     networkId: 505,
@@ -7692,7 +7723,7 @@ const chainArray = [
     explorers: [
       {
         name: 'DotOne Smart Chain Explorer',
-        url: 'https://explorer.dotone.network',
+        url: 'https://dotscan.one',
         icon: 'dotonechain',
         standard: 'EIP3091'
       }
@@ -11115,14 +11146,21 @@ const chainArray = [
   {
     name: 'Hyperliquid EVM Testnet',
     chain: 'HYPE',
-    rpc: [ 'https://api.hyperliquid-testnet.xyz/evm' ],
+    rpc: [
+      'https://rpc.hyperliquid-testnet.xyz/evm',
+      'https://api.hyperliquid-testnet.xyz/evm'
+    ],
     features: [ { name: 'EIP155' }, { name: 'EIP1559' } ],
-    faucets: [],
+    faucets: [
+      'https://faucet.chainstack.com/hyperliquid-testnet-faucet',
+      'https://faucet.quicknode.com/hyperliquid'
+    ],
     nativeCurrency: { name: 'HYPE', symbol: 'HYPE', decimals: 18 },
     infoURL: 'https://hyperfoundation.org/',
     shortName: 'hype-evm-testnet',
     chainId: 998,
     networkId: 998,
+    slip44: 1,
     explorers: [],
     redFlags: [ 'reusedChainId' ]
   },
@@ -18259,6 +18297,25 @@ const chainArray = [
     ]
   },
   {
+    name: 'MCN Blockchain',
+    chain: 'MCN',
+    rpc: [ 'https://rpc.mcnblockchain.com' ],
+    faucets: [],
+    nativeCurrency: { name: 'MCN', symbol: 'MCN', decimals: 18 },
+    features: [ { name: 'EIP155' }, { name: 'EIP1559' } ],
+    infoURL: 'https://mcnblockchain.com',
+    shortName: 'mcn',
+    chainId: 2325,
+    networkId: 2325,
+    explorers: [
+      {
+        name: 'MCNScan',
+        url: 'https://mcnscan.org',
+        standard: 'EIP3091'
+      }
+    ]
+  },
+  {
     name: 'Altcoinchain',
     chain: 'mainnet',
     rpc: [ 'https://rpc.wattxchange.app' ],
@@ -19547,6 +19604,11 @@ const chainArray = [
         name: 'Abstract Explorer',
         url: 'https://explorer.mainnet.abs.xyz',
         standard: 'EIP3091'
+      },
+      {
+        name: 'Codex Scan',
+        url: 'https://scan.codex.io/abs',
+        standard: 'EIP3091'
       }
     ],
     parent: {
@@ -19903,6 +19965,20 @@ const chainArray = [
       }
     ],
     icon: 'axon'
+  },
+  {
+    name: 'Yoa Testnet',
+    chain: 'YOA',
+    rpc: [],
+    features: [ { name: 'EIP155' }, { name: 'EIP1559' } ],
+    faucets: [],
+    nativeCurrency: { name: 'Yoa Testnet Yoa', symbol: 'tYOA', decimals: 18 },
+    infoURL: 'https://yoa.network',
+    shortName: 'yoa-testnet',
+    chainId: 2990,
+    networkId: 2990,
+    slip44: 1,
+    status: 'incubating'
   },
   {
     name: 'BitYuan Mainnet',
@@ -22258,6 +22334,11 @@ const chainArray = [
         name: 'tempo-explorer',
         url: 'https://explore.tempo.xyz',
         icon: 'tempo',
+        standard: 'EIP3091'
+      },
+      {
+        name: 'Codex Scan',
+        url: 'https://scan.codex.io/tempo',
         standard: 'EIP3091'
       }
     ]
@@ -30146,6 +30227,19 @@ const chainArray = [
     ]
   },
   {
+    name: 'Synergy Testnet',
+    chain: 'SNRG',
+    rpc: [],
+    faucets: [],
+    nativeCurrency: { name: 'Testnet Synergy Coin', symbol: 'tSNRG', decimals: 9 },
+    infoURL: 'https://synergy-network.io',
+    shortName: 'tsnrg',
+    chainId: 9969,
+    networkId: 9969,
+    icon: 'synergy-network',
+    status: 'incubating'
+  },
+  {
     name: 'Mind Smart Chain Testnet',
     chain: 'tMIND',
     icon: 'mindchain',
@@ -35454,6 +35548,30 @@ const chainArray = [
     ]
   },
   {
+    name: 'ANT CHAIN',
+    chain: 'ANT',
+    rpc: [ 'https://rpc.antchain.tech' ],
+    faucets: [],
+    nativeCurrency: { name: 'ANT', symbol: 'ANT', decimals: 18 },
+    infoURL: 'https://antchain.tech',
+    shortName: 'antchain',
+    chainId: 26800,
+    networkId: 26800,
+    explorers: [
+      {
+        name: 'ANT CHAIN Explorer',
+        url: 'https://antchain.tech/explorer',
+        standard: 'EIP3091'
+      }
+    ],
+    parent: {
+      type: 'L2',
+      chain: 'eip155-4663',
+      bridges: [ { url: 'https://antchain.tech/bridge/' } ]
+    },
+    status: 'active'
+  },
+  {
     name: 'OasisChain Mainnet',
     chain: 'OasisChain',
     rpc: [
@@ -37266,6 +37384,27 @@ const chainArray = [
     explorers: []
   },
   {
+    name: 'Bluewolfchain Mainnet',
+    chain: 'BWSC',
+    icon: 'bluewolfchain',
+    rpc: [ 'https://syncblock.network/evm' ],
+    features: [ { name: 'EIP155' }, { name: 'EIP1559' } ],
+    faucets: [],
+    nativeCurrency: { name: 'Bluewolfchain', symbol: 'BWSC', decimals: 18 },
+    infoURL: 'https://www.bluewolfchain.com',
+    shortName: 'bwsc',
+    chainId: 41234,
+    networkId: 41234,
+    explorers: [
+      {
+        name: 'Bluewolfchain Explorer',
+        url: 'https://syncblock.network/evm/explorer',
+        icon: 'bluewolfchain',
+        standard: 'EIP3091'
+      }
+    ]
+  },
+  {
     name: 'Aleph Zero EVM',
     chain: 'Aleph Zero EVM',
     icon: 'aleph-zero',
@@ -37563,6 +37702,11 @@ const chainArray = [
       {
         name: 'blockscout',
         url: 'https://celo.blockscout.com',
+        standard: 'EIP3091'
+      },
+      {
+        name: 'Codex Scan',
+        url: 'https://scan.codex.io/celo',
         standard: 'EIP3091'
       }
     ]
@@ -40195,6 +40339,11 @@ const chainArray = [
         url: 'https://explorer.linea.build',
         standard: 'EIP3091',
         icon: 'linea'
+      },
+      {
+        name: 'Codex Scan',
+        url: 'https://scan.codex.io/linea',
+        standard: 'EIP3091'
       }
     ],
     status: 'active'
@@ -47197,6 +47346,42 @@ const chainArray = [
     ]
   },
   {
+    name: 'MMIX Devnet',
+    chain: 'MMIX',
+    rpc: [],
+    faucets: [],
+    nativeCurrency: { name: 'MMIX Coin', symbol: 'MMIX', decimals: 18 },
+    infoURL: 'https://mmix.io/',
+    shortName: 'mmix-devnet',
+    chainId: 200934,
+    networkId: 200934,
+    status: 'incubating'
+  },
+  {
+    name: 'MMIX Testnet',
+    chain: 'MMIX',
+    rpc: [],
+    faucets: [],
+    nativeCurrency: { name: 'MMIX Coin', symbol: 'MMIX', decimals: 18 },
+    infoURL: 'https://mmix.io/',
+    shortName: 'mmix-testnet',
+    chainId: 200955,
+    networkId: 200955,
+    status: 'incubating'
+  },
+  {
+    name: 'MMIX Mainnet',
+    chain: 'MMIX',
+    rpc: [],
+    faucets: [],
+    nativeCurrency: { name: 'MMIX Coin', symbol: 'MMIX', decimals: 18 },
+    infoURL: 'https://mmix.io/',
+    shortName: 'mmix',
+    chainId: 200989,
+    networkId: 200989,
+    status: 'incubating'
+  },
+  {
     name: 'Alaya Mainnet',
     chain: 'Alaya',
     rpc: [
@@ -49657,6 +49842,18 @@ const chainArray = [
       chain: 'eip155-421614',
       bridges: [ { url: 'https://sepolia-bridge.syndr.com' } ]
     }
+  },
+  {
+    name: 'EnteleKRON Mainnet',
+    chain: 'ENK',
+    rpc: [],
+    faucets: [],
+    nativeCurrency: { name: 'EnteleKRON', symbol: 'ENK', decimals: 18 },
+    infoURL: 'https://entelekron.org',
+    shortName: 'entelekron',
+    chainId: 444777,
+    networkId: 444777,
+    status: 'incubating'
   },
   {
     name: 'Weelink Testnet',
@@ -56026,6 +56223,18 @@ const chainArray = [
         standard: 'none'
       }
     ]
+  },
+  {
+    name: 'EnteleKRON Testnet',
+    chain: 'ENK',
+    rpc: [],
+    faucets: [],
+    nativeCurrency: { name: 'Test EnteleKRON', symbol: 'tENK', decimals: 18 },
+    infoURL: 'https://entelekron.org',
+    shortName: 'entelekron-testnet',
+    chainId: 44477701,
+    networkId: 44477701,
+    status: 'incubating'
   },
   {
     name: 'Stavanger Public Testnet',
