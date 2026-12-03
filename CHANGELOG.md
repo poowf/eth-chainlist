@@ -1,5 +1,13 @@
 # Changelog
 
+### 0.0.891 (2026-12-03)
+
+
+### Maintenance
+
+* **release:** 0.0.890 ([8b3a824](https://github.com/poowf/eth-chainlist/commit/8b3a8246ed6bcab7b2129dfdbdb3cea637c6cfbb))
+* update chain data ([a818499](https://github.com/poowf/eth-chainlist/commit/a818499083744dcf8b76e6ff5398a66f4eda5028))
+
 ### 0.0.890 (2026-12-02)
 
 
