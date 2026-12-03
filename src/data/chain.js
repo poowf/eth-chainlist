@@ -6592,7 +6592,8 @@ const chainArray = [
       'https://pulsechain-rpc.publicnode.com',
       'wss://pulsechain-rpc.publicnode.com',
       'https://rpc-pulsechain.g4mm4.io',
-      'https://rpc.swiftnodes.io/rpc/pulsechain?key=${SWIFTNODES_API_KEY}'
+      'https://rpc.swiftnodes.io/rpc/pulsechain?key=${SWIFTNODES_API_KEY}',
+      'https://builder.pulsonic.cloud/rpc'
     ],
     icon: 'pulsechain',
     slip44: 60,
@@ -12137,6 +12138,11 @@ const chainArray = [
         url: 'https://scan.coredao.org',
         icon: 'core',
         standard: 'EIP3091'
+      },
+      {
+        name: 'Codex Scan',
+        url: 'https://scan.codex.io/core',
+        standard: 'EIP3091'
       }
     ]
   },
@@ -13659,6 +13665,11 @@ const chainArray = [
       {
         name: 'Seiscan',
         url: 'https://seiscan.io',
+        standard: 'EIP3091'
+      },
+      {
+        name: 'Codex Scan',
+        url: 'https://scan.codex.io/sei',
         standard: 'EIP3091'
       }
     ]
@@ -16948,6 +16959,11 @@ const chainArray = [
       {
         name: 'Ronin Block Explorer',
         url: 'https://app.roninchain.com',
+        standard: 'EIP3091'
+      },
+      {
+        name: 'Codex Scan',
+        url: 'https://scan.codex.io/ronin',
         standard: 'EIP3091'
       }
     ]
@@ -22526,6 +22542,11 @@ const chainArray = [
         url: 'https://megaeth.blockscout.com',
         icon: 'blockscout',
         standard: 'EIP3091'
+      },
+      {
+        name: 'Codex Scan',
+        url: 'https://scan.codex.io/mega',
+        standard: 'EIP3091'
       }
     ],
     parent: {
@@ -23049,6 +23070,18 @@ const chainArray = [
         standard: 'EIP3091'
       }
     ]
+  },
+  {
+    name: 'DAGREX Mainnet',
+    chain: 'DAGR',
+    rpc: [],
+    faucets: [],
+    nativeCurrency: { name: 'DAGREX', symbol: 'DAGR', decimals: 18 },
+    infoURL: 'https://dagrex.net',
+    shortName: 'dagr',
+    chainId: 4747,
+    networkId: 4747,
+    status: 'incubating'
   },
   {
     name: 'MEVerse Chain Testnet',
@@ -28458,6 +28491,27 @@ const chainArray = [
     networkId: 8768
   },
   {
+    name: 'Azore Mainnet',
+    chain: 'AZE',
+    rpc: [ 'https://rpc-mainnet.azore.technology' ],
+    features: [ { name: 'EIP155' }, { name: 'EIP1559' } ],
+    faucets: [],
+    nativeCurrency: { name: 'Azore', symbol: 'AZE', decimals: 18 },
+    infoURL: 'https://azorescan.com',
+    shortName: 'aze',
+    chainId: 8800,
+    networkId: 8800,
+    icon: 'azore',
+    explorers: [
+      {
+        name: 'Azorescan',
+        url: 'https://azorescan.com',
+        icon: 'azore',
+        standard: 'EIP3091'
+      }
+    ]
+  },
+  {
     name: 'Okto Testnet',
     chain: 'Okto',
     rpc: [ 'https://rpc.okto-testnet.zeeve.online' ],
@@ -29759,6 +29813,11 @@ const chainArray = [
       {
         name: 'Routescan',
         url: 'https://plasmascan.to',
+        standard: 'EIP3091'
+      },
+      {
+        name: 'Codex Scan',
+        url: 'https://scan.codex.io/plasma',
         standard: 'EIP3091'
       }
     ]
@@ -35896,6 +35955,26 @@ const chainArray = [
     parent: { type: 'L2', chain: 'eip155-11155111', bridges: [] }
   },
   {
+    name: 'Alpen',
+    chain: 'alpen',
+    rpc: [ 'https://alpen.mainnet.alpen.org' ],
+    faucets: [],
+    nativeCurrency: { name: 'Bitcoin', symbol: 'BTC', decimals: 18 },
+    features: [ { name: 'EIP155' }, { name: 'EIP1559' } ],
+    infoURL: 'https://alpen.org',
+    shortName: 'alpen',
+    chainId: 29032,
+    networkId: 29032,
+    explorers: [
+      {
+        name: 'Alpen Explorer',
+        url: 'https://explorer.mainnet.alpen.org',
+        icon: 'blockscout',
+        standard: 'EIP3091'
+      }
+    ]
+  },
+  {
     name: 'HYCHAIN Testnet',
     chainId: 29112,
     shortName: 'hychain-testnet',
@@ -38789,6 +38868,19 @@ const chainArray = [
         standard: 'EIP3091'
       }
     ]
+  },
+  {
+    name: 'DAGREX Testnet',
+    chain: 'DAGR',
+    rpc: [],
+    faucets: [],
+    nativeCurrency: { name: 'DAGREX Testnet', symbol: 'tDAGR', decimals: 18 },
+    infoURL: 'https://dagrex.net',
+    shortName: 'dagr-testnet',
+    chainId: 47470,
+    networkId: 47470,
+    slip44: 1,
+    status: 'incubating'
   },
   {
     name: 'Neo X Mainnet',
@@ -42258,6 +42350,18 @@ const chainArray = [
     icon: 'cycle'
   },
   {
+    name: 'eCEFACHAIN Mainnet',
+    chain: 'eCEFA',
+    rpc: [],
+    faucets: [],
+    nativeCurrency: { name: 'eCEFA', symbol: 'eCEFA', decimals: 18 },
+    infoURL: 'https://cefa.app',
+    shortName: 'ecefa',
+    chainId: 77770,
+    networkId: 77770,
+    status: 'incubating'
+  },
+  {
     name: 'Toronet Mainnet',
     chain: 'Toronet',
     icon: 'toronet',
@@ -42949,6 +43053,11 @@ const chainArray = [
         url: 'https://blastexplorer.io',
         icon: 'blast',
         standard: 'EIP3091'
+      },
+      {
+        name: 'Codex Scan',
+        url: 'https://scan.codex.io/blast',
+        standard: 'EIP3091'
       }
     ],
     parent: { type: 'L2', chain: 'eip155-1' }
@@ -43374,6 +43483,28 @@ const chainArray = [
     ]
   },
   {
+    name: 'Azore Testnet Floripa',
+    chain: 'AZE',
+    rpc: [ 'https://rpc-testnet.azore.technology' ],
+    features: [ { name: 'EIP155' }, { name: 'EIP1559' } ],
+    faucets: [ 'https://faucet.azorescan.com' ],
+    nativeCurrency: { name: 'Azore', symbol: 'AZE', decimals: 18 },
+    infoURL: 'https://azorescan.com',
+    shortName: 'aze-floripa',
+    chainId: 88001,
+    networkId: 88001,
+    slip44: 1,
+    icon: 'azore',
+    explorers: [
+      {
+        name: 'Azorescan Floripa',
+        url: 'https://floripa.azorescan.com',
+        icon: 'azore',
+        standard: 'EIP3091'
+      }
+    ]
+  },
+  {
     name: 'Nautilus Proteus Testnet',
     chain: 'ETH',
     icon: 'nautilus',
@@ -43415,6 +43546,7 @@ const chainArray = [
   {
     name: 'PLUS Mainnet',
     chain: 'PLUS',
+    icon: 'plus',
     rpc: [ 'https://rpc.plusmain.net', 'https://plusmain.net/api/rpc' ],
     faucets: [],
     nativeCurrency: { name: 'PLUS', symbol: 'PLUS', decimals: 18 },
@@ -43425,7 +43557,7 @@ const chainArray = [
     explorers: [
       {
         name: 'PLUS Explorer',
-        url: 'https://plusmain.net/scan',
+        url: 'https://scan.plusmain.net',
         standard: 'EIP3091'
       }
     ]
@@ -49744,6 +49876,17 @@ const chainArray = [
     ]
   },
   {
+    name: 'Incentium',
+    chain: 'ICT',
+    rpc: [ 'https://evm.incentium.org' ],
+    faucets: [],
+    nativeCurrency: { name: 'Incentium', symbol: 'ICT', decimals: 18 },
+    infoURL: 'https://incentium.org',
+    shortName: 'ict',
+    chainId: 428428,
+    networkId: 428428
+  },
+  {
     name: 'Markr Go',
     chain: 'Unified',
     icon: 'markrgo',
@@ -50394,6 +50537,18 @@ const chainArray = [
         standard: 'EIP3091'
       }
     ]
+  },
+  {
+    name: 'eCEFACHAIN Testnet',
+    chain: 'eCEFA',
+    rpc: [],
+    faucets: [],
+    nativeCurrency: { name: 'tECEFA', symbol: 'tECEFA', decimals: 18 },
+    infoURL: 'https://cefa.app',
+    shortName: 'ecefa-testnet',
+    chainId: 535618,
+    networkId: 535618,
+    status: 'incubating'
   },
   {
     name: 'OverProtocol Testnet',
@@ -54467,6 +54622,11 @@ const chainArray = [
         name: 'Zora Network Explorer',
         url: 'https://explorer.zora.energy',
         standard: 'EIP3091'
+      },
+      {
+        name: 'Codex Scan',
+        url: 'https://scan.codex.io/zora',
+        standard: 'EIP3091'
       }
     ]
   },
@@ -55783,6 +55943,18 @@ const chainArray = [
       }
     ],
     status: 'incubating'
+  },
+  {
+    name: 'Incentium Testnet',
+    chain: 'ICT',
+    rpc: [ 'https://evm-testnet.incentium.org' ],
+    faucets: [ 'https://faucet.incentium.org' ],
+    nativeCurrency: { name: 'Incentium', symbol: 'ICT', decimals: 18 },
+    infoURL: 'https://incentium.org',
+    shortName: 'ict-testnet',
+    chainId: 20261118,
+    networkId: 20261118,
+    status: 'active'
   },
   {
     name: 'Hokum Testnet',
