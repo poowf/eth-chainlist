@@ -17665,7 +17665,7 @@ const chainArray = [
     ]
   },
   {
-    name: 'Memento Testnet',
+    name: 'Memento Testnet 2129 (deprecated)',
     chain: 'Memento',
     rpc: [ 'https://rpc.memento.zeeve.online' ],
     faucets: [ 'https://faucet.memento.zeeve.online' ],
@@ -17675,7 +17675,8 @@ const chainArray = [
     shortName: 'memento-testnet',
     chainId: 2129,
     networkId: 2129,
-    explorers: []
+    explorers: [],
+    status: 'deprecated'
   },
   {
     name: 'BigShortBets Testnet',
@@ -39425,7 +39426,7 @@ const chainArray = [
     ]
   },
   {
-    name: 'Memento Mainnet',
+    name: 'Memento Mainnet (deprecated)',
     chain: 'Memento',
     rpc: [ 'https://rpc.mementoblockchain.com' ],
     faucets: [],
@@ -39435,7 +39436,8 @@ const chainArray = [
     shortName: 'memento-mainnet',
     chainId: 51888,
     networkId: 51888,
-    explorers: []
+    explorers: [],
+    status: 'deprecated'
   },
   {
     name: 'Electroneum Mainnet',
@@ -43594,6 +43596,20 @@ const chainArray = [
     shortName: 'atmain',
     chainId: 88188,
     networkId: 88188
+  },
+  {
+    name: 'Memento Testnet',
+    chain: 'Memento',
+    rpc: [],
+    faucets: [],
+    nativeCurrency: { name: 'Ether', symbol: 'ETH', decimals: 18 },
+    features: [ { name: 'EIP155' } ],
+    infoURL: 'https://mementoblockchain.com',
+    shortName: 'memento-sepolia',
+    chainId: 88288,
+    networkId: 88288,
+    explorers: [],
+    parent: { type: 'L2', chain: 'eip155-11155111' }
   },
   {
     name: 'InoAi',
@@ -54575,8 +54591,7 @@ const chainArray = [
         icon: 'valygo',
         standard: 'EIP3091'
       }
-    ],
-    parent: { type: 'L2', chain: 'eip155-43114', bridges: [] }
+    ]
   },
   {
     name: 'VALYGO NFT',
@@ -54600,8 +54615,7 @@ const chainArray = [
         icon: 'valygo',
         standard: 'EIP3091'
       }
-    ],
-    parent: { type: 'L2', chain: 'eip155-43114', bridges: [] }
+    ]
   },
   {
     name: 'Zora',
@@ -56757,6 +56771,20 @@ const chainArray = [
     ]
   },
   {
+    name: 'Lumera',
+    chain: 'LUMERA',
+    rpc: [ 'https://evm-rpc.lumera.io' ],
+    features: [ { name: 'EIP155' }, { name: 'EIP1559' } ],
+    faucets: [],
+    nativeCurrency: { name: 'Lumera', symbol: 'LUME', decimals: 18 },
+    infoURL: 'https://lumera.io',
+    shortName: 'lumera',
+    chainId: 76857769,
+    networkId: 76857769,
+    slip44: 60,
+    icon: 'lumera'
+  },
+  {
     name: 'Cryptos Testnet Beta',
     chain: 'CRYPTOS',
     rpc: [ 'https://rpc-testnet-beta-evm.cryptos.com' ],
@@ -57823,6 +57851,20 @@ const chainArray = [
       chain: 'eip155-11155111',
       bridges: [ { url: 'https://bridge.tau.gateway.fm' } ]
     }
+  },
+  {
+    name: 'Memento Mainnet',
+    chain: 'Memento',
+    rpc: [],
+    faucets: [],
+    nativeCurrency: { name: 'Ether', symbol: 'ETH', decimals: 18 },
+    features: [ { name: 'EIP155' } ],
+    infoURL: 'https://mementoblockchain.com',
+    shortName: 'memento',
+    chainId: 886229927,
+    networkId: 886229927,
+    explorers: [],
+    parent: { type: 'L2', chain: 'eip155-1' }
   },
   {
     name: 'Ancient8',
