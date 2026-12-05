@@ -565,6 +565,11 @@ const chainArray = [
         name: 'Cronos Explorer',
         url: 'https://explorer.cronos.com',
         standard: 'none'
+      },
+      {
+        name: 'Codex Scan',
+        url: 'https://scan.codex.io/cro',
+        standard: 'EIP3091'
       }
     ]
   },
@@ -4112,6 +4117,11 @@ const chainArray = [
       {
         name: 'OKLink',
         url: 'https://www.oklink.com/xlayer',
+        standard: 'EIP3091'
+      },
+      {
+        name: 'Codex Scan',
+        url: 'https://scan.codex.io/xlayer',
         standard: 'EIP3091'
       }
     ],
@@ -22971,7 +22981,9 @@ const chainArray = [
       'https://robinhood-mainnet-rpc.blockreq.com/v1/rpc/public',
       'https://api.blockvectra.com/v1/robinhood_mainnet/public',
       'https://robinhood.daybreak-rpc.network',
-      'https://rpc.swiftnodes.io/rpc/robinhood?key=${SWIFTNODES_API_KEY}'
+      'https://rpc.swiftnodes.io/rpc/robinhood?key=${SWIFTNODES_API_KEY}',
+      'https://robinhood-mainnet.rpc.blockhash.xyz/v1/${BLOCKHASH_API_KEY}',
+      'wss://robinhood-mainnet.rpc.blockhash.xyz/v1/${BLOCKHASH_API_KEY}'
     ],
     faucets: [],
     nativeCurrency: { name: 'Ether', symbol: 'ETH', decimals: 18 },
@@ -26524,17 +26536,17 @@ const chainArray = [
     name: 'Rome Rubicon Mainnet',
     chain: 'ROME',
     rpc: [ 'https://rubicon.mainnet.romeprotocol.xyz' ],
-    faucets: [ 'https://app.mainnet.romeprotocol.xyz' ],
+    faucets: [],
     nativeCurrency: { name: 'USDC', symbol: 'USDC', decimals: 18 },
     infoURL: 'https://rome.builders',
-    shortName: 'rome-palatine',
+    shortName: 'rome-rubicon',
     chainId: 7531,
     networkId: 7531,
     icon: 'rome',
     explorers: [
       {
         name: 'Rome Via Rubicon',
-        url: 'https://via-rubicon.mainnet.romeprotocol.xyz',
+        url: 'https://explorer.rubicon.mainnet.romeprotocol.xyz',
         icon: 'rome',
         standard: 'EIP3091'
       }
@@ -36871,6 +36883,27 @@ const chainArray = [
     ]
   },
   {
+    name: 'QOM',
+    chain: 'QOM',
+    icon: 'qomx',
+    rpc: [ 'https://rpc.qomx.io' ],
+    features: [ { name: 'EIP155' }, { name: 'EIP1559' } ],
+    faucets: [],
+    nativeCurrency: { name: 'QOMX', symbol: 'QOMX', decimals: 18 },
+    infoURL: 'https://qomx.io',
+    shortName: 'qomx',
+    chainId: 33303,
+    networkId: 33303,
+    explorers: [
+      {
+        name: 'QOM Scan',
+        url: 'https://scan.qomx.io',
+        icon: 'qomx',
+        standard: 'EIP3091'
+      }
+    ]
+  },
+  {
     name: 'Aves Mainnet',
     chain: 'AVS',
     rpc: [ 'https://rpc.avescoin.io' ],
@@ -37284,6 +37317,25 @@ const chainArray = [
       {
         name: 'Lens Testnet Block Explorer',
         url: 'https://block-explorer.testnet.lens.dev',
+        standard: 'none'
+      }
+    ]
+  },
+  {
+    name: 'UnyKorn Record Chain',
+    chain: 'UNYR',
+    rpc: [ 'https://proof.unykorn.org/api/evm' ],
+    faucets: [],
+    nativeCurrency: { name: 'UNYR', symbol: 'UNYR', decimals: 18 },
+    features: [ { name: 'EIP155' } ],
+    infoURL: 'https://chain.unykorn.ai',
+    shortName: 'unyr',
+    chainId: 37332,
+    networkId: 37332,
+    explorers: [
+      {
+        name: 'UnyKorn Record Chain explorer',
+        url: 'https://proof.unykorn.org/explorer',
         standard: 'none'
       }
     ]
@@ -38803,7 +38855,7 @@ const chainArray = [
       'wss://robinhood-testnet.drpc.org',
       'https://api.blockvectra.com/v1/robinhood_testnet/public'
     ],
-    faucets: [],
+    faucets: [ 'https://faucet.testnet.chain.robinhood.com' ],
     nativeCurrency: { name: 'Sepolia Ether', symbol: 'ETH', decimals: 18 },
     infoURL: 'https://docs.robinhood.com/chain/',
     shortName: 'rh-testnet',
@@ -47362,6 +47414,17 @@ const chainArray = [
     nativeCurrency: { name: 'Nitro', symbol: 'NOS', decimals: 18 }
   },
   {
+    name: 'Aegis',
+    chain: 'AEG',
+    rpc: [ 'https://rpc.aegscan.com' ],
+    faucets: [],
+    nativeCurrency: { name: 'Aegis', symbol: 'AEG', decimals: 18 },
+    infoURL: 'https://aegscan.com',
+    shortName: 'aegis',
+    chainId: 200025,
+    networkId: 200025
+  },
+  {
     name: 'Milkomeda C1 Testnet',
     chain: 'milkTAda',
     icon: 'milkomeda',
@@ -51463,6 +51526,11 @@ const chainArray = [
         url: 'https://explorer.katanarpc.com',
         icon: 'katana',
         standard: 'EIP3091'
+      },
+      {
+        name: 'Codex Scan',
+        url: 'https://scan.codex.io/katana',
+        standard: 'EIP3091'
       }
     ],
     parent: {
@@ -53419,6 +53487,17 @@ const chainArray = [
     chainId: 1998991,
     networkId: 1998991,
     explorers: []
+  },
+  {
+    name: 'Aegis Testnet',
+    chain: 'AEG',
+    rpc: [ 'https://rpc-testnet.aegscan.com' ],
+    faucets: [ 'https://faucet.aegscan.com' ],
+    nativeCurrency: { name: 'Aegis', symbol: 'AEG', decimals: 18 },
+    infoURL: 'https://testnet.aegscan.com',
+    shortName: 'aegis-testnet',
+    chainId: 2000251,
+    networkId: 2000251
   },
   {
     name: 'Jovay Sepolia Testnet',
