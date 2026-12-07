@@ -24235,6 +24235,25 @@ const chainArray = [
     ]
   },
   {
+    name: 'Arfi Mainnet',
+    chain: 'ARFI',
+    rpc: [ 'https://rpc.arficoin.com', 'wss://rpc.arficoin.com/ws' ],
+    faucets: [],
+    nativeCurrency: { name: 'ARFI', symbol: 'ARFI', decimals: 18 },
+    features: [ { name: 'EIP155' }, { name: 'EIP1559' } ],
+    infoURL: 'https://arficoin.com',
+    shortName: 'arfi',
+    chainId: 5452,
+    networkId: 5452,
+    explorers: [
+      {
+        name: 'ArfiScan',
+        url: 'https://scan.arficoin.com',
+        standard: 'none'
+      }
+    ]
+  },
+  {
     name: 'SagaEVM',
     chain: 'SagaEVM',
     rpc: [ 'https://sagaevm.jsonrpc.sagarpc.io' ],
@@ -37744,7 +37763,8 @@ const chainArray = [
       'https://xrpc.cl/arbitrum',
       'https://arbitrum-one-rpc.blockreq.com/v1/rpc/public',
       'https://rpc.swiftnodes.io/rpc/arbitrum?key=${SWIFTNODES_API_KEY}',
-      'https://api.blockvectra.com/v1/arb_mainnet/public'
+      'https://api.blockvectra.com/v1/arb_mainnet/public',
+      'https://arbitrum.daybreak-rpc.network'
     ],
     faucets: [],
     explorers: [
@@ -37756,12 +37776,6 @@ const chainArray = [
       {
         name: 'Arbitrum Explorer',
         url: 'https://explorer.arbitrum.io',
-        standard: 'EIP3091'
-      },
-      {
-        name: 'dexguru',
-        url: 'https://arbitrum.dex.guru',
-        icon: 'dexguru',
         standard: 'EIP3091'
       },
       {
@@ -47854,6 +47868,26 @@ const chainArray = [
     }
   },
   {
+    name: 'blocLabs Testnet',
+    chain: 'BLOC',
+    rpc: [ 'https://testnet-rpc.bloclabs.io' ],
+    features: [ { name: 'EIP155' } ],
+    faucets: [],
+    nativeCurrency: { name: 'blocLabs Gas', symbol: 'bGAS', decimals: 18 },
+    infoURL: 'https://bloclabs.io',
+    shortName: 'bloclabs-testnet',
+    chainId: 202611,
+    networkId: 202611,
+    explorers: [
+      {
+        name: 'blocLabs Testnet Explorer',
+        url: 'https://testnet-explorer.bloclabs.io',
+        standard: 'none'
+      }
+    ],
+    status: 'incubating'
+  },
+  {
     name: 'Jellie',
     title: 'Twala Testnet Jellie',
     shortName: 'twl-jellie',
@@ -51318,6 +51352,26 @@ const chainArray = [
     ]
   },
   {
+    name: 'PYRAX Forge',
+    chain: 'PYRAX',
+    icon: 'pyrax',
+    rpc: [ 'https://forge-rpc.pyrax.org' ],
+    faucets: [ 'https://pyrax-forge.faucet.pyrax.org' ],
+    nativeCurrency: { name: 'PYRAX', symbol: 'PYRX', decimals: 18 },
+    infoURL: 'https://pyrax.org',
+    shortName: 'pyrax-forge',
+    chainId: 710823,
+    networkId: 710823,
+    slip44: 1,
+    explorers: [
+      {
+        name: 'PYRAX Explorer',
+        url: 'https://pyrax-forge.explorer.pyrax.org',
+        standard: 'EIP3091'
+      }
+    ]
+  },
+  {
     name: 'Sei Devnet',
     chain: 'Sei',
     rpc: [
@@ -51364,6 +51418,25 @@ const chainArray = [
         name: 'zthscan',
         url: 'https://zthscan.com',
         icon: 'zether',
+        standard: 'none'
+      }
+    ]
+  },
+  {
+    name: 'GOAL Chain',
+    chain: 'GCM',
+    icon: 'goalchain',
+    rpc: [ 'https://rpc.goalmanager.io', 'https://rpc2.goalmanager.io' ],
+    faucets: [],
+    nativeCurrency: { name: 'GOAL Chain Manager', symbol: 'GCM', decimals: 18 },
+    infoURL: 'https://goalmanager.io',
+    shortName: 'gcm',
+    chainId: 716777,
+    networkId: 716777,
+    explorers: [
+      {
+        name: 'GOAL Chain Explorer',
+        url: 'https://scan.goalmanager.io',
         standard: 'none'
       }
     ]
@@ -51748,12 +51821,12 @@ const chainArray = [
     ]
   },
   {
-    name: 'Ostia DevNet',
+    name: 'Ostia TestNet',
     chain: 'Ostia',
-    rpc: [ 'https://ostia.devnet.romeprotocol.xyz/rpc' ],
-    faucets: [ 'https://ostia.devnet.romeprotocol.xyz/faucet' ],
+    rpc: [ 'https://ostia.testnet.romeprotocol.xyz/rpc' ],
+    faucets: [ 'https://ostia.testnet.romeprotocol.xyz/faucet' ],
     nativeCurrency: { name: 'Test ROME', symbol: 'tROME', decimals: 18 },
-    infoURL: 'https://docs.rome.builders/canton-zk-evm',
+    infoURL: 'https://docs.rome.builders/canton-zk-evm/testnet',
     shortName: 'ostia-devnet',
     chainId: 770101,
     networkId: 770101,
@@ -51762,8 +51835,8 @@ const chainArray = [
     status: 'incubating',
     explorers: [
       {
-        name: 'Ostia DevNet explorer',
-        url: 'https://ostia.devnet.romeprotocol.xyz',
+        name: 'Ostia TestNet explorer',
+        url: 'https://ostia.testnet.romeprotocol.xyz',
         icon: 'rome',
         standard: 'EIP3091'
       }
@@ -52606,6 +52679,26 @@ const chainArray = [
         name: 'Astria EVM Dusknet Explorer',
         url: 'https://explorer.evm.dusk-3.devnet.astria.org',
         standard: 'EIP3091'
+      }
+    ]
+  },
+  {
+    name: 'FORTYX Network',
+    chain: 'FYX',
+    rpc: [
+      'https://fortyx-dashboard.zerolayer-tools-01.workers.dev/api/evm/rpc'
+    ],
+    faucets: [ 'https://fortyx-dashboard.zerolayer-tools-01.workers.dev' ],
+    nativeCurrency: { name: 'FYX', symbol: 'FYX', decimals: 18 },
+    infoURL: 'https://fortyx-dashboard.zerolayer-tools-01.workers.dev',
+    shortName: 'fortyx',
+    chainId: 913702,
+    networkId: 913702,
+    explorers: [
+      {
+        name: 'FORTYX Explorer',
+        url: 'https://fortyx-explorer.zerolayer-tools-01.workers.dev',
+        standard: 'none'
       }
     ]
   },
