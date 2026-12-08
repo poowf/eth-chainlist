@@ -14362,6 +14362,25 @@ const chainArray = [
     ]
   },
   {
+    name: 'Zebvix Mainnet',
+    chain: 'ZXV',
+    rpc: [ 'https://rpc.zebvixchain.com/' ],
+    faucets: [],
+    nativeCurrency: { name: 'Zebvix', symbol: 'ZXV', decimals: 18 },
+    infoURL: 'https://zebvixchain.com/',
+    shortName: 'zxv',
+    chainId: 1502,
+    networkId: 1502,
+    redFlags: [ 'reusedChainId' ],
+    explorers: [
+      {
+        name: 'Zebvix Scan',
+        url: 'https://scan.zebvixchain.com',
+        standard: 'EIP3091'
+      }
+    ]
+  },
+  {
     name: 'Sherpax Mainnet',
     chain: 'Sherpax Mainnet',
     rpc: [ 'https://mainnet.sherpax.io/rpc' ],
@@ -15792,6 +15811,25 @@ const chainArray = [
       {
         name: 'ReDeFi Scan',
         url: 'https://scanlayer2.redefi.world',
+        standard: 'EIP3091'
+      }
+    ]
+  },
+  {
+    name: 'Zebvix Testnet',
+    chain: 'ZXV',
+    rpc: [ 'https://rpc-testnet.zebvixchain.com/' ],
+    faucets: [],
+    nativeCurrency: { name: 'Test Zebvix', symbol: 'tZXV', decimals: 18 },
+    infoURL: 'https://zebvixchain.com/network/',
+    shortName: 'tzxv',
+    chainId: 1902,
+    networkId: 1902,
+    redFlags: [ 'reusedChainId' ],
+    explorers: [
+      {
+        name: 'Zebvix Testnet Scan',
+        url: 'https://scan-testnet.zebvixchain.com',
         standard: 'EIP3091'
       }
     ]
@@ -17969,7 +18007,7 @@ const chainArray = [
     chain: 'Stable',
     icon: 'stable',
     rpc: [ 'https://rpc.testnet.stable.xyz' ],
-    faucets: [ 'https://faucet.stable.xyz' ],
+    faucets: [ 'https://www.stable.xyz/faucet' ],
     nativeCurrency: { name: 'USDT0', symbol: 'USDT0', decimals: 18 },
     infoURL: 'https://stable.xyz',
     shortName: 'stable-testnet',
@@ -18950,6 +18988,27 @@ const chainArray = [
       {
         name: 'Haus Chain Testnet Explorer',
         url: 'https://explorer-testnet.hausserver.xyz',
+        standard: 'EIP3091'
+      }
+    ]
+  },
+  {
+    name: 'Bilo',
+    chain: 'BILO',
+    icon: 'bilo',
+    rpc: [ 'https://rpc.bilo.network' ],
+    faucets: [],
+    nativeCurrency: { name: 'Bilo', symbol: 'BILO', decimals: 18 },
+    features: [ { name: 'EIP155' }, { name: 'EIP1559' } ],
+    infoURL: 'https://explorer.bilo.network/#/hakkinda',
+    shortName: 'bilo',
+    chainId: 2453,
+    networkId: 2453,
+    explorers: [
+      {
+        name: 'Bilo Explorer',
+        url: 'https://explorer.bilo.network',
+        icon: 'bilo',
         standard: 'EIP3091'
       }
     ]
@@ -21138,7 +21197,10 @@ const chainArray = [
     name: 'ZETAPHY',
     chain: 'ZETAPHY',
     icon: 'zetaphy',
-    rpc: [ 'https://129-221-199-191.sslip.io' ],
+    rpc: [
+      'https://rpc.sawasdeecoin.com',
+      'https://129-221-199-191.sslip.io'
+    ],
     faucets: [ 'https://app.sawasdeecoin.com/?tab=earn' ],
     nativeCurrency: { name: 'ZETAPHY', symbol: 'ZTPHY', decimals: 18 },
     features: [ { name: 'EIP155' }, { name: 'EIP1559' } ],
@@ -35869,6 +35931,27 @@ const chainArray = [
     icon: 'tractsafe'
   },
   {
+    name: 'Gensyn Testnet',
+    chain: 'Gensyn',
+    rpc: [ 'https://rpc.testnet.gensyn.ai' ],
+    faucets: [],
+    nativeCurrency: { name: 'Ether', symbol: 'ETH', decimals: 18 },
+    infoURL: 'https://gensyn.network/',
+    shortName: 'gensyn-testnet',
+    chainId: 28482,
+    networkId: 28482,
+    icon: 'gensyn-testnet',
+    explorers: [
+      {
+        name: 'Gensyn Testnet Explorer',
+        url: 'https://explorer.testnet.gensyn.ai',
+        standard: 'EIP3091'
+      }
+    ],
+    parent: { type: 'L2', chain: 'eip155-11155111', bridges: [] },
+    status: 'active'
+  },
+  {
     name: 'Vizing Testnet',
     title: 'Vizing Testnet',
     chain: 'Vizing Testnet',
@@ -41612,6 +41695,47 @@ const chainArray = [
       {
         name: 'CHEESE Explorer',
         url: 'https://cheesescan.com',
+        standard: 'EIP3091'
+      }
+    ]
+  },
+  {
+    name: 'OysBio Chain',
+    chain: 'OYS',
+    rpc: [ 'https://rpc.oys.bio', 'wss://rpc.oys.bio/ws' ],
+    features: [ { name: 'EIP155' }, { name: 'EIP1559' } ],
+    faucets: [],
+    nativeCurrency: { name: 'OysBio', symbol: 'OYS', decimals: 18 },
+    infoURL: 'https://oys.bio',
+    shortName: 'oys',
+    chainId: 69797,
+    networkId: 69797,
+    status: 'active',
+    explorers: [
+      {
+        name: 'OysBio Explorer',
+        url: 'https://explorer.oys.bio',
+        standard: 'EIP3091'
+      }
+    ]
+  },
+  {
+    name: 'OysBio Chain Testnet',
+    chain: 'OYS',
+    rpc: [ 'https://testnet-rpc.oys.bio', 'wss://testnet-rpc.oys.bio/ws' ],
+    features: [ { name: 'EIP155' }, { name: 'EIP1559' } ],
+    faucets: [ 'https://app.oys.bio/testnet/faucet' ],
+    nativeCurrency: { name: 'OysBio Test', symbol: 'tOYS', decimals: 18 },
+    infoURL: 'https://oys.bio',
+    shortName: 'oys-test',
+    chainId: 69798,
+    networkId: 69798,
+    slip44: 1,
+    status: 'active',
+    explorers: [
+      {
+        name: 'OysBio Testnet Explorer',
+        url: 'https://explorer-testnet.oys.bio',
         standard: 'EIP3091'
       }
     ]
@@ -51189,13 +51313,13 @@ const chainArray = [
     ]
   },
   {
-    name: 'Gensyn Testnet',
+    name: 'Gensyn Testnet Deprecated',
     chain: 'Gensyn',
     rpc: [ 'https://gensyn-testnet.g.alchemy.com/public' ],
     faucets: [],
     nativeCurrency: { name: 'Ether', symbol: 'ETH', decimals: 18 },
     infoURL: 'https://gensyn.network/',
-    shortName: 'gensyn-testnet',
+    shortName: 'gensyn-testnet-deprecated',
     chainId: 685685,
     networkId: 685685,
     icon: 'gensyn-testnet',
@@ -51207,12 +51331,12 @@ const chainArray = [
       }
     ],
     parent: { type: 'L2', chain: 'eip155-11155111', bridges: [] },
-    status: 'active'
+    status: 'deprecated'
   },
   {
     name: 'Gensyn Mainnet',
     chain: 'Gensyn',
-    rpc: [ 'https://gensyn-mainnet.g.alchemy.com/public' ],
+    rpc: [ 'https://rpc-gensyn-mainnet.t.conduit.xyz' ],
     faucets: [],
     nativeCurrency: { name: 'Ether', symbol: 'ETH', decimals: 18 },
     infoURL: 'https://gensyn.network/',
@@ -51223,7 +51347,7 @@ const chainArray = [
     explorers: [
       {
         name: 'Gensyn Mainnet Explorer',
-        url: 'https://gensyn-mainnet.explorer.alchemy.com',
+        url: 'https://explorer-gensyn-mainnet.t.conduit.xyz',
         standard: 'EIP3091'
       }
     ],
