@@ -9316,7 +9316,7 @@ const chainArray = [
     name: 'Telcoin Network',
     chain: 'TEL',
     icon: 'telcoin',
-    rpc: [],
+    rpc: [ 'https://rpc.telcoin.network' ],
     features: [ { name: 'EIP155' }, { name: 'EIP1559' } ],
     faucets: [],
     nativeCurrency: { name: 'Telcoin', symbol: 'TEL', decimals: 18 },
@@ -9324,8 +9324,21 @@ const chainArray = [
     shortName: 'tn',
     chainId: 731,
     networkId: 731,
-    status: 'incubating',
-    explorers: []
+    status: 'active',
+    explorers: [
+      {
+        name: 'telscan.io',
+        url: 'https://telscan.io',
+        icon: 'telcoin',
+        standard: 'EIP3091'
+      },
+      {
+        name: 'telscan.xyz',
+        url: 'https://telscan.xyz',
+        icon: 'telcoin',
+        standard: 'EIP3091'
+      }
+    ]
   },
   {
     name: 'Pione BOS Chain Mainnet',
@@ -16943,8 +16956,14 @@ const chainArray = [
     slip44: 1,
     explorers: [
       {
-        name: 'telscan',
-        url: 'https://telscan.io',
+        name: 'telscan.io',
+        url: 'https://adiri.telscan.io',
+        icon: 'telcoin',
+        standard: 'EIP3091'
+      },
+      {
+        name: 'telscan.xyz',
+        url: 'https://adiri.telscan.xyz',
         icon: 'telcoin',
         standard: 'EIP3091'
       }
@@ -23074,6 +23093,11 @@ const chainArray = [
         name: 'Codex Scan',
         url: 'https://scan.codex.io/robinhood',
         standard: 'EIP3091'
+      },
+      {
+        name: 'hoodini',
+        url: 'https://explorer.hoodini.sh',
+        standard: 'EIP3091'
       }
     ],
     status: 'active',
@@ -23145,6 +23169,19 @@ const chainArray = [
         standard: 'EIP3091'
       }
     ]
+  },
+  {
+    name: 'IoTeX BunkerNet',
+    chain: 'iotex.io',
+    rpc: [],
+    faucets: [],
+    nativeCurrency: { name: 'IoTeX', symbol: 'IOTX', decimals: 18 },
+    infoURL: 'https://github.com/iotexproject/iips/pull/95',
+    shortName: 'iotex-bunkernet',
+    chainId: 4691,
+    networkId: 4691,
+    slip44: 1,
+    status: 'incubating'
   },
   {
     name: 'DAGREX Mainnet',
@@ -28644,6 +28681,26 @@ const chainArray = [
         standard: 'EIP3091'
       }
     ]
+  },
+  {
+    name: 'Bronk Network',
+    chain: 'BRONK',
+    rpc: [ 'https://rpc.bronkxbank.com' ],
+    faucets: [],
+    nativeCurrency: { name: 'Bronk', symbol: 'BRONK', decimals: 18 },
+    features: [ { name: 'EIP155' }, { name: 'EIP1559' } ],
+    infoURL: 'https://bronkxbank.com',
+    shortName: 'bronk',
+    chainId: 8819,
+    networkId: 8819,
+    explorers: [
+      {
+        name: 'Bronk Explorer',
+        url: 'https://explorer.bronkxbank.com',
+        standard: 'EIP3091'
+      }
+    ],
+    status: 'active'
   },
   {
     name: 'IOTA EVM',
@@ -43967,6 +44024,26 @@ const chainArray = [
     ]
   },
   {
+    name: 'KuSpin Chain',
+    chain: 'KUSP',
+    icon: 'kuspin',
+    rpc: [ 'https://rpc.kuspin.app', 'wss://rpc.kuspin.app/ws' ],
+    features: [ { name: 'EIP155' }, { name: 'EIP1559' } ],
+    faucets: [],
+    nativeCurrency: { name: 'KuSpin', symbol: 'KUSP', decimals: 18 },
+    infoURL: 'https://kuspin.app',
+    shortName: 'ksp',
+    chainId: 88881,
+    networkId: 88881,
+    explorers: [
+      {
+        name: 'KuSpin Explorer',
+        url: 'https://explorer.kuspin.app',
+        standard: 'EIP3091'
+      }
+    ]
+  },
+  {
     name: 'Chiliz Spicy Testnet',
     chain: 'CHZ',
     rpc: [ 'https://spicy-rpc.chiliz.com' ],
@@ -44018,6 +44095,29 @@ const chainArray = [
       {
         name: 'chilizscan',
         url: 'https://scan.chiliz.com',
+        standard: 'EIP3091'
+      }
+    ]
+  },
+  {
+    name: 'KuSpin Testnet',
+    chain: 'KUSP',
+    icon: 'kuspin',
+    rpc: [
+      'https://testnet-rpc.kuspin.app',
+      'wss://testnet-rpc.kuspin.app/ws'
+    ],
+    features: [ { name: 'EIP155' }, { name: 'EIP1559' } ],
+    faucets: [],
+    nativeCurrency: { name: 'Test KuSpin', symbol: 'tKUSP', decimals: 18 },
+    infoURL: 'https://kuspin.app',
+    shortName: 'tksp',
+    chainId: 88889,
+    networkId: 88889,
+    explorers: [
+      {
+        name: 'KuSpin Explorer',
+        url: 'https://explorer.kuspin.app',
         standard: 'EIP3091'
       }
     ]
