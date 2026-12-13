@@ -6235,7 +6235,7 @@ const chainArray = [
     name: 'VirBiCoin',
     chain: 'VBC',
     rpc: [ 'https://rpc.virbicoin.com' ],
-    faucets: [],
+    faucets: [ 'https://pool.virbicoin.com/faucet' ],
     nativeCurrency: { name: 'VBC', symbol: 'VBC', decimals: 18 },
     infoURL: 'https://www.virbicoin.com',
     shortName: 'virbicoin',
@@ -10574,8 +10574,9 @@ const chainArray = [
     name: 'Haust Mainnet',
     title: 'Haust Mainnet',
     chain: 'Haust',
-    rpc: [ 'https://haust-network-rpc.eu-north-2.gateway.fm' ],
+    rpc: [],
     faucets: [],
+    status: 'deprecated',
     features: [ { name: 'EIP155' } ],
     nativeCurrency: { name: 'HAUST', symbol: 'HAUST', decimals: 18 },
     infoURL: 'https://haust.network/',
@@ -10583,14 +10584,6 @@ const chainArray = [
     chainId: 938,
     networkId: 938,
     icon: 'haust',
-    explorers: [
-      {
-        name: 'blockscout',
-        url: 'https://haust-network-blockscout.eu-north-2.gateway.fm',
-        icon: 'haust',
-        standard: 'EIP3091'
-      }
-    ],
     parent: {
       type: 'L2',
       chain: 'eip155-1',
@@ -20532,6 +20525,27 @@ const chainArray = [
     ]
   },
   {
+    name: 'VirBiCoin Testnet',
+    chain: 'VBC',
+    rpc: [ 'https://testnet.virbicoin.com/rpc' ],
+    faucets: [ 'https://testnet.virbicoin.com/faucet' ],
+    nativeCurrency: { name: 'Test VBC', symbol: 'tVBC', decimals: 18 },
+    infoURL: 'https://www.virbicoin.com',
+    shortName: 'tvbc',
+    chainId: 3290,
+    networkId: 3290,
+    slip44: 1,
+    icon: 'vbc',
+    explorers: [
+      {
+        name: 'VirBiCoin Testnet Explorer',
+        url: 'https://testnet.virbicoin.com',
+        icon: 'vbc',
+        standard: 'EIP3091'
+      }
+    ]
+  },
+  {
     name: 'Realio Testnet',
     chain: 'Realio Testnet',
     rpc: [
@@ -21493,6 +21507,32 @@ const chainArray = [
         standard: 'EIP3091'
       }
     ]
+  },
+  {
+    name: 'Haust Network',
+    chain: 'HAUST',
+    rpc: [ 'https://rpc.haust.gateway.fm', 'wss://rpc.haust.gateway.fm/ws' ],
+    faucets: [],
+    features: [ { name: 'EIP155' }, { name: 'EIP1559' } ],
+    nativeCurrency: { name: 'Haust', symbol: 'HAUST', decimals: 18 },
+    infoURL: 'https://haust.network/',
+    shortName: 'haust-network',
+    chainId: 3864,
+    networkId: 3864,
+    icon: 'haust',
+    explorers: [
+      {
+        name: 'Haustscan',
+        url: 'https://haustscan.com',
+        icon: 'haust',
+        standard: 'EIP3091'
+      }
+    ],
+    parent: {
+      type: 'L2',
+      chain: 'eip155-1',
+      bridges: [ { url: 'https://haustbridge.com' } ]
+    }
   },
   {
     name: 'Firechain zkEVM Ghostrider',
@@ -26332,6 +26372,26 @@ const chainArray = [
     networkId: 7210,
     icon: 'nibiru',
     explorers: []
+  },
+  {
+    name: 'Quantum Solution Coin Mainnet',
+    chain: 'QSC',
+    rpc: [
+      'https://quantum-solution-coin-explorer.webmaster-bc8.workers.dev/rpc/mainnet'
+    ],
+    faucets: [],
+    nativeCurrency: { name: 'Quantum Solution Coin', symbol: 'QSC', decimals: 18 },
+    infoURL: 'https://quantum-solution-coin-explorer.webmaster-bc8.workers.dev',
+    shortName: 'qsc',
+    chainId: 7217,
+    networkId: 7217,
+    explorers: [
+      {
+        name: 'Quantum Solution Coin Explorer',
+        url: 'https://quantum-solution-coin-explorer.webmaster-bc8.workers.dev',
+        standard: 'none'
+      }
+    ]
   },
   {
     name: 'Nibiru devnet-3',
@@ -31611,6 +31671,29 @@ const chainArray = [
         name: 'blockscout',
         url: 'https://explorer-test.statemesh.net',
         icon: 'blockscout',
+        standard: 'EIP3091'
+      }
+    ]
+  },
+  {
+    name: 'Ulejra Network',
+    chain: 'ULEJRA',
+    rpc: [ 'https://rpc.ulejra.org' ],
+    faucets: [],
+    nativeCurrency: {
+      name: 'Ulejra Network Gas (no value)',
+      symbol: 'ULJGAS',
+      decimals: 18
+    },
+    features: [ { name: 'EIP155' }, { name: 'EIP1559' } ],
+    infoURL: 'https://ulejra.ai',
+    shortName: 'ulejra',
+    chainId: 11415,
+    networkId: 11415,
+    explorers: [
+      {
+        name: 'Ulejra Network Explorer',
+        url: 'https://explorer-new.ulejra.org',
         standard: 'EIP3091'
       }
     ]
@@ -39588,6 +39671,25 @@ const chainArray = [
     ]
   },
   {
+    name: 'FrostBit',
+    title: 'FrostBit Mainnet',
+    chain: 'FB',
+    rpc: [ 'https://frostbit.io/rpc' ],
+    faucets: [],
+    nativeCurrency: { name: 'FrostBit', symbol: 'FB', decimals: 18 },
+    infoURL: 'https://frostbit.io',
+    shortName: 'frostbit',
+    chainId: 51025,
+    networkId: 51025,
+    explorers: [
+      {
+        name: 'FrostBit Explorer',
+        url: 'https://frostbit.io',
+        standard: 'none'
+      }
+    ]
+  },
+  {
     name: 'Lumoz Testnet Alpha',
     chain: 'ETH',
     rpc: [
@@ -41767,11 +41869,13 @@ const chainArray = [
     shortName: 'oys',
     chainId: 69797,
     networkId: 69797,
+    icon: 'oysbio',
     status: 'active',
     explorers: [
       {
         name: 'OysBio Explorer',
         url: 'https://explorer.oys.bio',
+        icon: 'oysbio',
         standard: 'EIP3091'
       }
     ]
@@ -41787,12 +41891,14 @@ const chainArray = [
     shortName: 'oys-test',
     chainId: 69798,
     networkId: 69798,
+    icon: 'oysbio',
     slip44: 1,
     status: 'active',
     explorers: [
       {
         name: 'OysBio Testnet Explorer',
         url: 'https://explorer-testnet.oys.bio',
+        icon: 'oysbio',
         standard: 'EIP3091'
       }
     ]
@@ -45760,13 +45866,13 @@ const chainArray = [
     explorers: []
   },
   {
-    name: 'Creditcoin',
+    name: 'CTC Chain',
     chain: 'CTC',
     icon: 'creditcoin',
     rpc: [ 'https://mainnet3.creditcoin.network' ],
     features: [ { name: 'EIP155' }, { name: 'EIP1559' } ],
     nativeCurrency: { name: 'CTC', symbol: 'CTC', decimals: 18 },
-    infoURL: 'https://creditcoin.org',
+    infoURL: 'https://ctcchain.org',
     shortName: 'ctc',
     chainId: 102030,
     networkId: 102030,
@@ -45781,13 +45887,13 @@ const chainArray = [
     ]
   },
   {
-    name: 'Creditcoin Testnet',
+    name: 'CTC Chain Testnet',
     chain: 'CTC',
     icon: 'creditcoin',
     rpc: [ 'https://rpc.cc3-testnet.creditcoin.network' ],
     features: [ { name: 'EIP155' }, { name: 'EIP1559' } ],
     nativeCurrency: { name: 'Testnet CTC', symbol: 'tCTC', decimals: 18 },
-    infoURL: 'https://creditcoin.org',
+    infoURL: 'https://ctcchain.org',
     shortName: 'ctctest',
     chainId: 102031,
     networkId: 102031,
@@ -45802,13 +45908,13 @@ const chainArray = [
     ]
   },
   {
-    name: 'Creditcoin Devnet',
+    name: 'CTC Chain Devnet',
     chain: 'CTC',
     icon: 'creditcoin',
     rpc: [ 'https://rpc.cc3-devnet.creditcoin.network' ],
     features: [ { name: 'EIP155' }, { name: 'EIP1559' } ],
     nativeCurrency: { name: 'Devnet CTC', symbol: 'devCTC', decimals: 18 },
-    infoURL: 'https://creditcoin.org',
+    infoURL: 'https://ctcchain.org',
     shortName: 'ctcdev',
     chainId: 102032,
     networkId: 102032,
@@ -48106,6 +48212,26 @@ const chainArray = [
       {
         name: 'blocLabs Testnet Explorer',
         url: 'https://testnet-explorer.bloclabs.io',
+        standard: 'none'
+      }
+    ],
+    status: 'active'
+  },
+  {
+    name: 'blocLabs Network',
+    chain: 'BLOC',
+    rpc: [ 'https://rpc.bloclabs.io' ],
+    features: [ { name: 'EIP155' } ],
+    faucets: [],
+    nativeCurrency: { name: 'blocLabs Gas', symbol: 'bGAS', decimals: 18 },
+    infoURL: 'https://bloclabs.io',
+    shortName: 'bloclabs',
+    chainId: 202612,
+    networkId: 202612,
+    explorers: [
+      {
+        name: 'blocLabs Network Explorer',
+        url: 'https://explorer.bloclabs.io',
         standard: 'none'
       }
     ],
@@ -52103,6 +52229,25 @@ const chainArray = [
     ]
   },
   {
+    name: 'ProGamer',
+    chain: 'PGRC',
+    icon: 'pgrc',
+    rpc: [ 'https://rpc.pgrcoin.com' ],
+    faucets: [],
+    nativeCurrency: { name: 'ProGamer', symbol: 'PGRC', decimals: 18 },
+    infoURL: 'https://pgrcoin.com',
+    shortName: 'pgrc',
+    chainId: 777077,
+    networkId: 777077,
+    explorers: [
+      {
+        name: 'ProGamer Explorer',
+        url: 'https://explorer.pgrcoin.com',
+        standard: 'EIP3091'
+      }
+    ]
+  },
+  {
     name: 'MANORA L2 Testnet',
     title: 'MANORA L2 Testnet',
     chain: 'MANORA',
@@ -52289,6 +52434,18 @@ const chainArray = [
     status: 'active'
   },
   {
+    name: 'Lemniscate Mainnet',
+    chain: 'LMNS',
+    icon: 'lemniscate',
+    rpc: [],
+    faucets: [],
+    nativeCurrency: { name: 'Lemniscate', symbol: 'LMNS', decimals: 18 },
+    infoURL: 'https://lemniscate.network',
+    shortName: 'lmns',
+    chainId: 800000,
+    networkId: 800000
+  },
+  {
     name: 'OctaSpace',
     chain: 'OCTA',
     rpc: [ 'https://rpc.octa.space', 'wss://rpc.octa.space' ],
@@ -52307,6 +52464,19 @@ const chainArray = [
         standard: 'EIP3091'
       }
     ]
+  },
+  {
+    name: 'Lemniscate Testnet',
+    chain: 'LMNS',
+    icon: 'lemniscate',
+    rpc: [],
+    faucets: [],
+    nativeCurrency: { name: 'Lemniscate Testnet', symbol: 'tLMNS', decimals: 18 },
+    infoURL: 'https://lemniscate.network',
+    shortName: 'lmns-testnet',
+    chainId: 800008,
+    networkId: 800008,
+    status: 'incubating'
   },
   {
     name: 'Ethpar Testnet',
@@ -53290,6 +53460,18 @@ const chainArray = [
     ]
   },
   {
+    name: 'MyRx PQC Testnet',
+    chain: 'MRXPQT',
+    rpc: [ 'https://pqc-testnet-rpc.myrxwallet.io' ],
+    faucets: [ 'https://faucet-testnet.myrxwallet.io' ],
+    nativeCurrency: { name: 'MyRx PQC Test Token', symbol: 'tMRXPQ', decimals: 18 },
+    infoURL: 'https://myrxwallet.io',
+    shortName: 'myrxpqt',
+    chainId: 1024087,
+    networkId: 1024087,
+    explorers: []
+  },
+  {
     name: 'Netmind Chain Testnet',
     title: 'NetMind Chain Testnet',
     chain: 'NetMind',
@@ -53707,6 +53889,18 @@ const chainArray = [
       chain: 'eip155-1',
       bridges: [ { url: 'https://portal.playfi.ai/bridge' } ]
     }
+  },
+  {
+    name: 'Qedem',
+    chain: 'QDM',
+    rpc: [],
+    faucets: [],
+    nativeCurrency: { name: 'Qedem', symbol: 'QDM', decimals: 18 },
+    infoURL: 'https://qedem.org',
+    shortName: 'qdm',
+    chainId: 1618033,
+    networkId: 1618033,
+    status: 'incubating'
   },
   {
     name: 'Xterio Testnet',
@@ -54435,6 +54629,25 @@ const chainArray = [
       {
         name: 'Moonchain Geneva Testnet',
         url: 'https://geneva-explorer.moonchain.com',
+        standard: 'EIP3091'
+      }
+    ]
+  },
+  {
+    name: 'OYO Network',
+    chain: 'OYO',
+    rpc: [ 'https://rpc.oyonetwork.com' ],
+    faucets: [],
+    nativeCurrency: { name: 'OYO', symbol: 'OYO', decimals: 18 },
+    features: [ { name: 'EIP155' } ],
+    infoURL: 'https://oyonetwork.com',
+    shortName: 'oyo',
+    chainId: 5200207,
+    networkId: 5200207,
+    explorers: [
+      {
+        name: 'Orunmila',
+        url: 'https://scan.oyonetwork.com',
         standard: 'EIP3091'
       }
     ]
@@ -57660,6 +57873,18 @@ const chainArray = [
     ]
   },
   {
+    name: 'MyRx PQC Mainnet',
+    chain: 'MRXPQ',
+    rpc: [ 'https://pqc-rpc.myrxwallet.io' ],
+    faucets: [],
+    nativeCurrency: { name: 'MyRx PQC Token', symbol: 'MRXPQ', decimals: 18 },
+    infoURL: 'https://myrxwallet.io',
+    shortName: 'myrxpq',
+    chainId: 203204205,
+    networkId: 203204205,
+    explorers: []
+  },
+  {
     name: 'Kanazawa',
     title: 'Meld Testnet Kanazawa',
     chain: 'Kanazawa',
@@ -58566,6 +58791,25 @@ const chainArray = [
     icon: 'itani'
   },
   {
+    name: 'KDAR Network',
+    chain: 'KDAR',
+    rpc: [ 'https://rpc.kdartechnologies.io' ],
+    faucets: [],
+    nativeCurrency: { name: 'KDAR Gold', symbol: 'KDARG', decimals: 18 },
+    features: [ { name: 'EIP155' } ],
+    infoURL: 'https://kdartechnologies.io',
+    shortName: 'kdar',
+    chainId: 1262764370,
+    networkId: 1262764370,
+    explorers: [
+      {
+        name: 'KDAR Network Explorer',
+        url: 'https://scan.kdartechnologies.io',
+        standard: 'EIP3091'
+      }
+    ]
+  },
+  {
     name: 'HUMAN Protocol',
     title: 'HUMAN Protocol',
     chain: 'wan-red-ain',
@@ -58986,21 +59230,13 @@ const chainArray = [
     rpc: [ 'https://rpc-testnet.haust.app' ],
     features: [ { name: 'EIP155' } ],
     faucets: [ 'https://faucet.haust.app' ],
-    status: 'active',
+    status: 'deprecated',
     nativeCurrency: { name: 'HAUST', symbol: 'HAUST', decimals: 18 },
     infoURL: 'https://haust.network/',
     shortName: 'HaustTestnet',
     chainId: 1523903251,
     networkId: 1523903251,
     icon: 'haust',
-    explorers: [
-      {
-        name: 'Haust Network Testnet Explorer',
-        url: 'https://explorer-testnet.haust.app',
-        icon: 'haust',
-        standard: 'EIP3091'
-      }
-    ],
     parent: {
       type: 'L2',
       chain: 'eip155-11155111',
@@ -59031,6 +59267,7 @@ const chainArray = [
     title: 'Haust Testnet',
     chain: 'Haust-testnet',
     rpc: [ 'https://rpc-test.haust.network' ],
+    status: 'deprecated',
     faucets: [ 'https://haust-testnet-faucet.eu-north-2.gateway.fm' ],
     nativeCurrency: { name: 'HAUST', symbol: 'HAUST', decimals: 18 },
     infoURL: 'https://haust.network/',
@@ -59038,14 +59275,6 @@ const chainArray = [
     chainId: 1570754601,
     networkId: 1570754601,
     icon: 'haust',
-    explorers: [
-      {
-        name: 'blockscout',
-        url: 'https://haust-testnet-blockscout.eu-north-2.gateway.fm',
-        icon: 'haust',
-        standard: 'EIP3091'
-      }
-    ],
     parent: {
       type: 'L2',
       chain: 'eip155-11155111',
@@ -59286,6 +59515,30 @@ const chainArray = [
       bridges: [ { url: 'https://bridge-sepolia.silicon.network' } ]
     },
     status: 'active'
+  },
+  {
+    name: 'Geode',
+    chain: 'GEODE',
+    rpc: [],
+    faucets: [],
+    nativeCurrency: { name: 'GEODE', symbol: 'GEODE', decimals: 18 },
+    infoURL: 'https://geodechain.com',
+    shortName: 'geode',
+    chainId: 1734700900,
+    networkId: 1734700900,
+    status: 'incubating'
+  },
+  {
+    name: 'Geode Testnet',
+    chain: 'GEODE',
+    rpc: [],
+    faucets: [],
+    nativeCurrency: { name: 'Testnet GEODE', symbol: 'tGEODE', decimals: 18 },
+    infoURL: 'https://geodechain.com',
+    shortName: 'geodet',
+    chainId: 1734700916,
+    networkId: 1734700916,
+    status: 'incubating'
   },
   {
     name: 'Kakarot Sepolia (Deprecated)',
