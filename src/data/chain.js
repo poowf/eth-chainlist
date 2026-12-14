@@ -611,29 +611,26 @@ const chainArray = [
     ]
   },
   {
-    name: 'Boba Network Rinkeby Testnet',
-    chain: 'ETH',
-    status: 'deprecated',
-    rpc: [ 'https://rinkeby.boba.network/' ],
+    name: 'Scar',
+    chain: 'SCAR',
+    icon: 'scar',
+    status: 'active',
+    rpc: [ 'https://scar.network/rpc', 'https://rpc.scar.network/' ],
     faucets: [],
-    nativeCurrency: { name: 'Ether', symbol: 'ETH', decimals: 18 },
-    infoURL: 'https://boba.network',
-    shortName: 'BobaRinkeby',
+    nativeCurrency: { name: 'SCAR', symbol: 'SCAR', decimals: 18 },
+    features: [ { name: 'EIP155' }, { name: 'EIP1559' } ],
+    infoURL: 'https://scar.network/',
+    shortName: 'scar',
     chainId: 28,
     networkId: 28,
-    slip44: 1,
+    redFlags: [ 'reusedChainId' ],
     explorers: [
       {
-        name: 'Blockscout',
-        url: 'https://blockexplorer.rinkeby.boba.network',
+        name: 'Scar Explorer',
+        url: 'https://explorer.scar.network/chain-28',
         standard: 'none'
       }
-    ],
-    parent: {
-      type: 'L2',
-      chain: 'eip155-4',
-      bridges: [ { url: 'https://gateway.rinkeby.boba.network' } ]
-    }
+    ]
   },
   {
     name: 'Genesis L1',
@@ -5149,7 +5146,7 @@ const chainArray = [
   {
     name: 'Kroma',
     chain: 'ETH',
-    rpc: [ 'https://api.kroma.network', 'https://rpc-kroma.rockx.com' ],
+    rpc: [],
     faucets: [],
     nativeCurrency: { name: 'Ether', symbol: 'ETH', decimals: 18 },
     infoURL: 'https://kroma.network',
@@ -5157,19 +5154,13 @@ const chainArray = [
     shortName: 'kroma',
     chainId: 255,
     networkId: 255,
-    explorers: [
-      {
-        name: 'blockscout',
-        url: 'https://blockscout.kroma.network',
-        icon: 'blockscout',
-        standard: 'EIP3091'
-      }
-    ],
+    explorers: [],
     parent: {
       type: 'L2',
       chain: 'eip155-1',
       bridges: [ { url: 'https://kroma.network/bridge' } ]
-    }
+    },
+    status: 'deprecated'
   },
   {
     name: 'Huobi ECO Chain Testnet',
@@ -14011,6 +14002,33 @@ const chainArray = [
     ]
   },
   {
+    name: 'VFlow',
+    chain: 'VFL',
+    icon: 'vflow',
+    rpc: [
+      'https://vflow-rpc.zkverify.io',
+      'wss://vflow-rpc.zkverify.io',
+      'https://vflow-rpc.n.dwellir.com',
+      'wss://vflow-rpc.n.dwellir.com',
+      'https://rpc.ankr.com/vflow_mainnet'
+    ],
+    features: [ { name: 'EIP155' }, { name: 'EIP1559' } ],
+    faucets: [],
+    nativeCurrency: { name: 'zkVerify', symbol: 'VFY', decimals: 18 },
+    infoURL: 'https://zkverify.io',
+    shortName: 'vfl',
+    chainId: 1408,
+    networkId: 1408,
+    explorers: [
+      {
+        name: 'subscan',
+        url: 'https://vflow.subscan.io',
+        icon: 'subscan',
+        standard: 'EIP3091'
+      }
+    ]
+  },
+  {
     name: 'Silicon zkEVM Sepolia Testnet(Deprecated)',
     title: 'Silicon zkEVM Sepolia Testnet(Deprecated)',
     chain: 'Silicon',
@@ -18611,23 +18629,17 @@ const chainArray = [
     networkId: 2358,
     slip44: 1,
     nativeCurrency: { name: 'Sepolia Ether', symbol: 'ETH', decimals: 18 },
-    rpc: [ 'https://api.sepolia.kroma.network' ],
+    rpc: [],
     faucets: [],
     infoURL: 'https://kroma.network',
     icon: 'kroma',
-    explorers: [
-      {
-        name: 'blockscout',
-        url: 'https://blockscout.sepolia.kroma.network',
-        icon: 'kroma',
-        standard: 'EIP3091'
-      }
-    ],
+    explorers: [],
     parent: {
       type: 'L2',
       chain: 'eip155-11155111',
       bridges: [ { url: 'https://kroma.network/bridge' } ]
-    }
+    },
+    status: 'deprecated'
   },
   {
     name: 'KiteAI',
@@ -28425,12 +28437,6 @@ const chainArray = [
         standard: 'EIP3091'
       },
       {
-        name: 'dexguru',
-        url: 'https://base.dex.guru',
-        icon: 'dexguru',
-        standard: 'EIP3091'
-      },
-      {
         name: 'Codex Scan',
         url: 'https://scan.codex.io/base',
         standard: 'EIP3091'
@@ -28798,7 +28804,14 @@ const chainArray = [
     infoURL: 'https://quantvestrix.io',
     shortName: 'qvtx',
     chainId: 8825,
-    networkId: 8825
+    networkId: 8825,
+    explorers: [
+      {
+        name: 'QVTX Scan',
+        url: 'https://rpc.quantvestrix.io/_scan/8825',
+        standard: 'EIP3091'
+      }
+    ]
   },
   {
     name: 'Hydra Chain Testnet',
@@ -34577,7 +34590,14 @@ const chainArray = [
     infoURL: 'https://quantvestrix.io',
     shortName: 'qvtx2',
     chainId: 20232,
-    networkId: 20232
+    networkId: 20232,
+    explorers: [
+      {
+        name: 'QVTX Scan',
+        url: 'https://rpc.quantvestrix.io/_scan/20232',
+        standard: 'EIP3091'
+      }
+    ]
   },
   {
     name: 'CHEESE Blockchain Mainnet',
@@ -45794,6 +45814,20 @@ const chainArray = [
     status: 'incubating'
   },
   {
+    name: 'Xitchain Testnet V2',
+    chain: 'XITCOIN',
+    faucets: [],
+    rpc: [],
+    nativeCurrency: { name: 'Xitcoin', symbol: 'XTC', decimals: 18 },
+    infoURL: 'https://xitcoin.com/chain/',
+    shortName: 'xtct-v2',
+    chainId: 101089,
+    networkId: 101089,
+    icon: 'xitcoin',
+    explorers: [],
+    status: 'deprecated'
+  },
+  {
     name: 'Xitchain Testnet',
     chain: 'XITCOIN',
     faucets: [ 'https://faucet-testnet.xitchain.com/' ],
@@ -45801,8 +45835,8 @@ const chainArray = [
     nativeCurrency: { name: 'Xitcoin', symbol: 'XTC', decimals: 18 },
     infoURL: 'https://xitcoin.com/chain/',
     shortName: 'xtct',
-    chainId: 101089,
-    networkId: 101089,
+    chainId: 101090,
+    networkId: 101090,
     icon: 'xitcoin',
     explorers: [
       {
