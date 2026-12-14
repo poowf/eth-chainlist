@@ -1,6 +1,6 @@
 {
   "name": "eth-chainlist",
-  "version": "0.0.897",
+  "version": "0.0.898",
   "description": "List of EVM Chains",
   "main": "index.js",
   "scripts": {
