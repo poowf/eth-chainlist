@@ -5966,7 +5966,9 @@ const chainArray = [
     chain: 'ETH',
     rpc: [
       'https://rpc.zksync-era-testnet.zksync.dev',
-      'wss://rpc.zksync-era-testnet.zksync.dev/ws'
+      'wss://rpc.zksync-era-testnet.zksync.dev/ws',
+      'https://zksync-sepolia.drpc.org',
+      'wss://zksync-sepolia.drpc.org'
     ],
     faucets: [],
     nativeCurrency: { name: 'Ether', symbol: 'ETH', decimals: 18 },
@@ -26642,6 +26644,19 @@ const chainArray = [
     ]
   },
   {
+    name: 'QELT Chain',
+    chain: 'QELT7358',
+    rpc: [],
+    faucets: [],
+    nativeCurrency: { name: 'QELT', symbol: 'QELT', decimals: 18 },
+    features: [ { name: 'EIP155' } ],
+    infoURL: 'https://qelt.ai',
+    shortName: 'qelt7358',
+    chainId: 7358,
+    networkId: 7358,
+    status: 'incubating'
+  },
+  {
     name: 'Rarimo',
     title: 'Rarimo Mainnet',
     chain: 'ETH',
@@ -36237,6 +36252,31 @@ const chainArray = [
     ]
   },
   {
+    name: 'ATON Lab',
+    title: 'ATON Lab',
+    chain: 'ATON',
+    icon: 'atonlab',
+    rpc: [
+      'https://wallet-rpc-lab.aton-chain.com/wallet',
+      'https://rpc-lab.aton-chain.com/public'
+    ],
+    faucets: [],
+    nativeCurrency: { name: 'ATHR', symbol: 'ATHR', decimals: 18 },
+    infoURL: 'https://aton-chain.com',
+    shortName: 'aton-lab',
+    chainId: 28667,
+    networkId: 28667,
+    slip44: 1,
+    explorers: [
+      {
+        name: 'ATON Lab Explorer',
+        url: 'https://explorer.aton-chain.com/lab',
+        icon: 'atonlab',
+        standard: 'EIP3091'
+      }
+    ]
+  },
+  {
     name: 'Boba Sepolia',
     chain: 'ETH',
     rpc: [
@@ -42607,6 +42647,7 @@ const chainArray = [
     shortName: 'logchain',
     chainId: 76401,
     networkId: 76401,
+    icon: 'logchain',
     explorers: [
       {
         name: 'LOG Chain Explorer',
@@ -53142,6 +53183,27 @@ const chainArray = [
     ]
   },
   {
+    name: 'Droox Chain',
+    chain: 'DROOX',
+    icon: 'droox',
+    rpc: [ 'https://rpc.droox.app', 'wss://ws.droox.app' ],
+    faucets: [],
+    nativeCurrency: { name: 'Droox Coin', symbol: 'DROOX', decimals: 18 },
+    features: [ { name: 'EIP155' }, { name: 'EIP1559' } ],
+    infoURL: 'https://droox.app',
+    shortName: 'droox',
+    chainId: 888999,
+    networkId: 888999,
+    explorers: [
+      {
+        name: 'DrooxScan',
+        url: 'https://scan.droox.app',
+        icon: 'droox',
+        standard: 'EIP3091'
+      }
+    ]
+  },
+  {
     name: 'Posichain Mainnet Shard 0',
     chain: 'PSC',
     rpc: [ 'https://api.posichain.org', 'https://api.s0.posichain.org' ],
@@ -56772,6 +56834,26 @@ const chainArray = [
         name: 'Dendritic Explorer',
         url: 'https://dendritic.network/explorer',
         icon: 'dendritic',
+        standard: 'EIP3091'
+      }
+    ]
+  },
+  {
+    name: 'NodeLoc',
+    chain: 'NLOC',
+    icon: 'nloc',
+    rpc: [ 'https://rpc.nloc.cc' ],
+    faucets: [],
+    nativeCurrency: { name: 'NLOC', symbol: 'NLOC', decimals: 18 },
+    features: [ { name: 'EIP155' } ],
+    infoURL: 'https://nloc.cc',
+    shortName: 'nloc',
+    chainId: 20261212,
+    networkId: 20261212,
+    explorers: [
+      {
+        name: 'NodeLoc Explorer',
+        url: 'https://explorer.nloc.cc',
         standard: 'EIP3091'
       }
     ]
