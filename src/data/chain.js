@@ -6127,8 +6127,8 @@ const chainArray = [
     slip44: 641,
     explorers: [
       {
-        name: 'KCC Explorer',
-        url: 'https://explorer.kcc.io/en',
+        name: 'Codex Scan',
+        url: 'https://scan.codex.io/kcs',
         standard: 'EIP3091'
       }
     ]
@@ -11955,9 +11955,8 @@ const chainArray = [
     icon: 'zkevm',
     explorers: [
       {
-        name: 'blockscout',
-        url: 'https://zkevm.polygonscan.com',
-        icon: 'zkevm',
+        name: 'Codex Scan',
+        url: 'https://scan.codex.io/polygonzkevm',
         standard: 'EIP3091'
       }
     ],
@@ -19167,6 +19166,18 @@ const chainArray = [
         standard: 'EIP3091'
       }
     ]
+  },
+  {
+    name: 'Ancorex',
+    chain: 'ANCOREX',
+    rpc: [],
+    faucets: [],
+    nativeCurrency: { name: 'Ancorex', symbol: 'ANCX', decimals: 18 },
+    infoURL: 'https://ancorex.net',
+    shortName: 'ancorex',
+    chainId: 2510,
+    networkId: 2510,
+    status: 'incubating'
   },
   {
     name: 'Karak Goerli',
@@ -26871,6 +26882,26 @@ const chainArray = [
     chainId: 7599,
     networkId: 7599,
     icon: 'skyx'
+  },
+  {
+    name: 'KarChain Testnet',
+    chain: 'KRM',
+    rpc: [ 'https://84-235-175-36.sslip.io/rpc' ],
+    faucets: [ 'https://karchain.vercel.app/#/testnet' ],
+    nativeCurrency: { name: 'Test KRM', symbol: 'KRM', decimals: 18 },
+    features: [ { name: 'EIP155' }, { name: 'EIP1559' } ],
+    infoURL: 'https://karchain.vercel.app',
+    shortName: 'krm-test',
+    chainId: 7652,
+    networkId: 7652,
+    slip44: 1,
+    explorers: [
+      {
+        name: 'KarChain Explorer',
+        url: 'https://karchain.vercel.app/#/explorer',
+        standard: 'EIP3091'
+      }
+    ]
   },
   {
     name: 'CarrChain Mainnet',
@@ -34903,7 +34934,7 @@ const chainArray = [
     faucets: [],
     nativeCurrency: { name: 'IEUM', symbol: 'IEUM', decimals: 18 },
     infoURL: 'https://iem.aah.name',
-    shortName: 'c4ei',
+    shortName: 'ieum',
     chainId: 21004,
     networkId: 21004,
     redFlags: [ 'reusedChainId' ],
@@ -35582,6 +35613,19 @@ const chainArray = [
     explorers: []
   },
   {
+    name: 'Ancorex Testnet',
+    title: 'Ancorex Testnet',
+    chain: 'ANCOREX',
+    rpc: [],
+    faucets: [],
+    nativeCurrency: { name: 'Ancorex', symbol: 'ANCX', decimals: 18 },
+    infoURL: 'https://ancorex.net',
+    shortName: 'ancorex-testnet',
+    chainId: 25100,
+    networkId: 25100,
+    status: 'incubating'
+  },
+  {
     name: 'LiquidLayer Mainnet',
     chain: 'LiquidLayer',
     icon: 'lila',
@@ -36103,6 +36147,23 @@ const chainArray = [
         standard: 'EIP3091'
       }
     ]
+  },
+  {
+    name: 'Aere Network Testnet',
+    chain: 'AERE',
+    icon: 'aere',
+    rpc: [
+      'https://testnet-rpc.aere.network',
+      'wss://testnet-rpc.aere.network/ws'
+    ],
+    features: [ { name: 'EIP155' }, { name: 'EIP1559' } ],
+    faucets: [ 'https://aere.network/testnet.html' ],
+    nativeCurrency: { name: 'Testnet Aere', symbol: 'tAERE', decimals: 18 },
+    infoURL: 'https://aere.network/testnet.html',
+    shortName: 'aere-testnet',
+    chainId: 28001,
+    networkId: 28001,
+    slip44: 1
   },
   {
     name: 'XferChain Mainnet',
@@ -41867,6 +41928,20 @@ const chainArray = [
     networkId: 3344
   },
   {
+    name: 'Oppar',
+    chain: 'OPR',
+    rpc: [
+      'https://project--3fd3236c-3dd1-4dc0-8690-842109f9fa62.lovable.app/api/public/rpc'
+    ],
+    features: [ { name: 'EIP155' } ],
+    faucets: [],
+    nativeCurrency: { name: 'Oppar', symbol: 'OPR', decimals: 18 },
+    infoURL: 'https://project--3fd3236c-3dd1-4dc0-8690-842109f9fa62.lovable.app',
+    shortName: 'opr',
+    chainId: 67727,
+    networkId: 67727
+  },
+  {
     name: 'Henesys',
     chain: 'Henesys',
     rpc: [ 'https://henesys-rpc.msu.io' ],
@@ -44063,6 +44138,26 @@ const chainArray = [
       {
         name: 'PLUS Explorer',
         url: 'https://scan.plusmain.net',
+        standard: 'EIP3091'
+      }
+    ]
+  },
+  {
+    name: 'Kubrix Zircon Testnet',
+    chain: 'KBRX',
+    icon: 'kubrix',
+    rpc: [ 'https://zircon-rpc.kubrix.network' ],
+    faucets: [ 'https://studio.kubrix.network' ],
+    nativeCurrency: { name: 'Zircon Kubrix', symbol: 'tKBRX', decimals: 18 },
+    infoURL: 'https://kubrix.org',
+    shortName: 'kubrix-zircon',
+    chainId: 88101,
+    networkId: 88101,
+    explorers: [
+      {
+        name: 'KubrixScan Explorer',
+        url: 'https://explorer.kubrix.network',
+        icon: 'kubrix',
         standard: 'EIP3091'
       }
     ]
@@ -51016,7 +51111,8 @@ const chainArray = [
       'https://scroll-rpc.publicnode.com',
       'wss://scroll-rpc.publicnode.com',
       'https://scroll-rpc.blockreq.com/v1/rpc/public',
-      'https://rpc.swiftnodes.io/rpc/scroll?key=${SWIFTNODES_API_KEY}'
+      'https://rpc.swiftnodes.io/rpc/scroll?key=${SWIFTNODES_API_KEY}',
+      'https://api.blockvectra.com/v1/scroll_mainnet/public'
     ],
     faucets: [],
     nativeCurrency: { name: 'Ether', symbol: 'ETH', decimals: 18 },
@@ -58153,6 +58249,18 @@ const chainArray = [
     ]
   },
   {
+    name: 'Umbra Mainnet Stealth',
+    chain: 'USM',
+    rpc: [],
+    faucets: [],
+    nativeCurrency: { name: 'Ether', symbol: 'ETH', decimals: 18 },
+    infoURL: '',
+    shortName: 'umbra-mainnet',
+    chainId: 201400007,
+    networkId: 201400007,
+    explorers: []
+  },
+  {
     name: 'MyRx PQC Mainnet',
     chain: 'MRXPQ',
     rpc: [ 'https://pqc-rpc.myrxwallet.io' ],
@@ -59008,7 +59116,7 @@ const chainArray = [
     name: 'Mirasmanda',
     chain: 'MIRASMANDA',
     rpc: [ 'https://rpc.evm.mirasmanda.uz' ],
-    faucets: [ 'https://faucet.evm.mirasmanda.uz' ],
+    faucets: [],
     nativeCurrency: { name: 'Gas', symbol: 'GAS', decimals: 18 },
     features: [ { name: 'EIP155' } ],
     infoURL: 'https://asterium.uz/',
@@ -59029,7 +59137,7 @@ const chainArray = [
     name: 'Mirasmanda UAT Testnet',
     chain: 'MIRASMANDA',
     rpc: [ 'https://rpc-uat.evm.mirasmanda.uz' ],
-    faucets: [ 'https://faucet-uat.evm.mirasmanda.uz' ],
+    faucets: [],
     nativeCurrency: { name: 'Gas', symbol: 'GAS', decimals: 18 },
     features: [ { name: 'EIP155' } ],
     infoURL: 'https://asterium.uz/',
@@ -59997,6 +60105,18 @@ const chainArray = [
       chain: 'eip155-1',
       bridges: [ { url: 'https://ruby.exchange/bridge.html' } ]
     }
+  },
+  {
+    name: 'Umbra stealth testnet',
+    chain: 'UST',
+    rpc: [],
+    faucets: [],
+    nativeCurrency: { name: 'Ether', symbol: 'ETH', decimals: 18 },
+    infoURL: '',
+    shortName: 'umbra-testnet',
+    chainId: 2080448199,
+    networkId: 2080448199,
+    explorers: []
   },
   {
     name: 'Accumulate Kermit',
